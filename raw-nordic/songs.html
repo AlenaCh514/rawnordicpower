@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Songs — Raw Nordic Power</title>
+<meta name="description" content="All songs by Raw Nordic Power — lyrics and videos. Sing along with Ragna.">
+<style>
+  :root {
+    --bg: #0b0d10; --panel: #14181d; --panel2: #1a1f26; --line: #2a313a;
+    --text: #e8e4dc; --muted: #9aa5b1; --ember: #c96a2e; --ember-bright: #e0a458; --steel: #7d8a99;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; }
+  body::before {
+    content: ""; position: fixed; inset: 0;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(201,106,46,.16), transparent),
+      radial-gradient(ellipse 60% 40% at 50% 110%, rgba(70,90,110,.12), transparent);
+    pointer-events: none;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; }
+  .back { font-family: Arial, Helvetica, sans-serif; font-size: .85em; color: var(--muted); text-decoration: none; display: inline-block; margin-top: 18px; }
+  .back:hover { color: #fff; }
+  header { text-align: center; padding: 28px 0 10px; }
+  header img { width: 110px; height: 110px; border-radius: 50%; border: 2px solid var(--line); box-shadow: 0 0 40px rgba(0,0,0,.7); }
+  header h1 { font-size: 1.8em; letter-spacing: .14em; margin-top: 14px; text-transform: uppercase; font-weight: normal; }
+  h2 { font-size: 1.4em; letter-spacing: .1em; text-transform: uppercase; margin: 22px 0 16px; border-bottom: 1px solid var(--line); padding-bottom: 8px; font-weight: normal; }
+  .song-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; margin-bottom: 2px; border-bottom: 1px solid var(--line); }
+  .song-row .num { color: var(--ember); font-weight: bold; min-width: 28px; }
+  .song-row .t { font-size: .72em; letter-spacing: .05em; white-space: nowrap; }
+  .song-row .leader { flex: 1 1 40px; border-bottom: 2px dotted #555; height: 1px; min-width: 24px; }
+  .song-row .btns { display: flex; gap: 8px; flex-shrink: 0; }
+  .song-row .btn { width: 88px; padding: 6px 4px; font-size: .62em; text-align: center; white-space: nowrap; overflow: hidden; }
+  @media (max-width: 900px){ .song-row { flex-wrap: wrap; } .song-row .leader { display: none; } }
+  .search { width: 100%; padding: 11px 14px; margin-bottom: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; color: var(--text); font-size: 1em; font-family: Arial, Helvetica, sans-serif; }
+  .search::placeholder { color: var(--muted); }
+  .search:focus { outline: none; border-color: var(--ember); }
+  .no-result { color: var(--muted); font-style: italic; padding: 10px 0; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .btn {
+    font-family: Arial, Helvetica, sans-serif; font-size: .82em; letter-spacing: .08em; text-transform: uppercase;
+    display: inline-block; padding: 9px 16px; border-radius: 3px; text-decoration: none; cursor: pointer;
+    border: 1px solid var(--ember); color: #fff; background: var(--ember);
+  }
+  .btn.ghost { background: transparent; color: var(--ember-bright); border-color: var(--ember); }
+  .btn.steel { background: transparent; color: var(--steel); border-color: var(--line); }
+  .btn.disabled { opacity: .45; cursor: default; }
+  .btn:hover:not(.disabled) { filter: brightness(1.15); }
+  .lyrics { white-space: pre-line; font-size: 1.08em; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 24px; }
+  .lyrics .chorus { color: var(--ember-bright); font-weight: bold; }
+  .note { color: var(--muted); font-size: .92em; font-style: italic; margin-top: 10px; }
+  footer { text-align: center; color: var(--muted); font-size: .95em; margin-top: 40px; }
+  .footer-links { margin: 10px 0; }
+  .footer-links a { color: var(--ember-bright); text-decoration: none; margin: 0 8px; }
+  .footer-links a:hover { text-decoration: underline; }
+  .support-note { display: none; background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 14px 18px; margin-top: 14px; color: var(--muted); max-width: 480px; margin-left: auto; margin-right: auto; }
+  .support-note.show { display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Raw Nordic Power</a>
+  <header>
+    <img src="assets/logo.png" alt="Raw Nordic Power">
+    <h1>Raw Nordic Power</h1>
+  </header>
+
+  <main>
+    <h2>Songs</h2>
+    <input type="search" class="search" id="search-songs" placeholder="Search songs...">
+    <div id="song-list"></div>
+    <div id="lyrics-view" style="display:none;"></div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="https://open.spotify.com/artist/4Q9DwFClcy4tc3WDVEiBjY" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://music.apple.com/us/artist/raw-nordic-power/6796071953" target="_blank" rel="noopener">Apple Music</a>
+      <a href="https://music.amazon.com/artists/B0HC5DM6D9" target="_blank" rel="noopener">Amazon Music</a>
+      <a href="https://www.youtube.com/@RawNordicPower" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.facebook.com/profile.php?id=61596821917273" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/rawnordicpower/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@rawnordicpower" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <p>Raw Nordic Power — Music of strength, courage, and an unbreakable spirit.</p>
+  </footer>
+</div>
+
+<script src="songs.js"></script>
+<script>
+function songById(id){ return SONGS.find(s=>s.id===id); }
+function supportBtn(){ return '<button class="btn steel support-btn">Support the Artist</button>'; }
+function videoBtn(song){
+  if(!song.video) return '<span class="btn ghost disabled">Video — soon</span>';
+  return '<a class="btn ghost" href="'+song.video+'" target="_blank" rel="noopener">Watch Video</a>';
+}
+
+let searchQuery = '';
+function matchSong(s){
+  return !searchQuery || s.title.toLowerCase().includes(searchQuery);
+}
+function renderSongs(){
+  const list = SONGS.filter(matchSong);
+  document.getElementById('song-list').innerHTML = list.length ? list.map(s =>
+    '<div class="song-row"><span class="num">'+(SONGS.indexOf(s)+1)+'.</span><span class="t">'+s.title+'</span><span class="leader"></span><span class="btns">' +
+    '<a class="btn ghost" href="#'+s.id+'">Lyrics</a>' +
+    (s.video ? '<a class="btn ghost" href="'+s.video+'" target="_blank" rel="noopener">Video</a>' : '<span class="btn ghost disabled">Video — soon</span>') +
+    '</span></div>'
+  ).join('') : '<p class="no-result">No songs found.</p>';
+}
+function renderLyricsView(id){
+  const s = songById(id);
+  const list = document.getElementById('song-list');
+  const view = document.getElementById('lyrics-view');
+  const search = document.getElementById('search-songs');
+  if(!s){ list.style.display=''; if(search) search.style.display=''; view.style.display='none'; return; }
+  list.style.display='none'; if(search) search.style.display='none'; view.style.display='';
+  view.innerHTML =
+    '<h3 style="font-size:1.2em;margin-bottom:14px;">'+s.title+'</h3>' +
+    '<div class="lyrics">'+highlightChorus(s.lyrics)+'</div>' +
+    '<div class="btn-row">' + videoBtn(s) + supportBtn() + '</div>' +
+    '<div class="support-note" id="support-note-song">A link to support the artist will appear here soon.</div>' +
+    '<div class="btn-row"><a class="btn ghost" href="#">← All songs</a></div>';
+}
+function route(){
+  const id = location.hash.replace(/^#/,'');
+  renderLyricsView(id || null);
+}
+function highlightChorus(text){
+  return text.split('\n').map(line => {
+    if (/^(THE VALKYRIES CALL|RISE,|A NEW|BEHOLD|HEAR THIS|FALL AND RISE|FIGHT AGAIN|DEATH IS NOT|WE RISE AGAIN)/.test(line.trim()))
+      return '<span class="chorus">'+line+'</span>';
+    return line;
+  }).join('\n');
+}
+document.addEventListener('click', e=>{
+  if(e.target.classList && e.target.classList.contains('support-btn')){
+    const scope = e.target.closest('div');
+    const n = (scope && scope.parentElement && scope.parentElement.querySelector('.support-note')) || document.getElementById('support-note-song');
+    if(n) n.classList.toggle('show');
+  }
+});
+document.getElementById('search-songs').addEventListener('input', e=>{
+  searchQuery = e.target.value.trim().toLowerCase();
+  renderSongs();
+});
+window.addEventListener('hashchange', route);
+renderSongs(); route();
+</script>
+</body>
+</html>
