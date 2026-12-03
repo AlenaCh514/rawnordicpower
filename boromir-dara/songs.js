@@ -45,6 +45,7 @@ const SONGS = [
     title: "А кто вам право дал меня судить",
     mp3: "audio/%D0%90%20%D0%BA%D1%82%D0%BE%20%D0%B2%D0%B0%D0%BC%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%20%D0%B4%D0%B0%D0%BB%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C....mp3",
     video: "https://www.youtube.com/watch?v=LXjMphyg77s",
+    cover: "assets/covers/a-kto-vam-pravo-dal-menya-sudit.jpg",
     lyrics: ``
   },
   {
@@ -52,6 +53,7 @@ const SONGS = [
     title: "А на пороге стоял отец",
     mp3: "audio/%D0%90%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D1%80%D0%BE%D0%B3%D0%B5%20%D1%81%D1%82%D0%BE%D1%8F%D0%BB%20%D0%BE%D1%82%D0%B5%D1%86.mp3",
     video: "https://www.youtube.com/watch?v=ejmodNw4jmQ",
+    cover: "assets/covers/a-na-poroge-stoyal-otets.jpg",
     lyrics: ``
   },
   {
@@ -59,6 +61,7 @@ const SONGS = [
     title: "Аринушка-Аринка",
     mp3: "audio/%D0%90%D1%80%D0%B8%D0%BD%D1%83%D1%88%D0%BA%D0%B0%20-%20%D0%90%D1%80%D0%B8%D0%BD%D0%BA%D0%B0.mp3",
     video: "https://www.youtube.com/watch?v=FKN4dn-fZLI",
+    cover: "assets/covers/arinushka-arinka.jpg",
     lyrics: ``
   },
   {
@@ -89,6 +92,7 @@ const SONGS = [
     title: "Мой сын никогда не будет мной",
     mp3: "audio/%D0%9C%D0%BE%D0%B9%20%D1%81%D1%8B%D0%BD%20%D0%BD%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BD%D0%B5%20%D0%B1%D1%83%D0%B4%D0%B5%D1%82%20%D0%BC%D0%BD%D0%BE%D0%B9..mp3",
     video: "",
+    cover: "assets/covers/moy-syn-nikogda-ne-budet-mnoy.jpg",
     lyrics: ``
   },
   {
@@ -139,6 +143,7 @@ const SONGS = [
     title: "Я всё равно вернусь",
     mp3: "audio/%D0%AF%20%D0%B2%D1%81%D0%B5%20%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%20%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%81%D1%8C.mp3",
     video: "",
+    cover: "assets/covers/ya-vse-ravno-vernus.jpg",
     lyrics: ``
   },
   {
@@ -205,6 +210,7 @@ const SONGS = [
     title: "Мы волки",
     mp3: "audio/%D0%BC%D1%8B%20%D0%B2%D0%BE%D0%BB%D0%BA%D0%B8.mp3",
     video: "https://www.youtube.com/watch?v=5T-0uA5PX4Y",
+    cover: "assets/covers/my-volki.jpg",
     lyrics: ``
   },
   {
@@ -230,6 +236,7 @@ const SONGS = [
     title: "Шальной",
     mp3: "audio/%D1%88%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9.mp3",
     video: "https://www.youtube.com/watch?v=BHWy8ltoKes",
+    cover: "assets/covers/shalnoy.jpg",
     lyrics: ``
   },
 ];
