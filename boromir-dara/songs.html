@@ -29,8 +29,8 @@
     pointer-events: none;
   }
   .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; z-index: 1; }
-  .listener { position: fixed; right: 0; bottom: 0; width: min(48vw, 560px); opacity: .30; mix-blend-mode: screen; pointer-events: none; z-index: 0; mask-image: linear-gradient(to left, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to left, #000 60%, transparent 99%); }
-  .listener.mirror { right: auto; left: 0; transform: scaleX(-1); mask-image: linear-gradient(to right, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to right, #000 60%, transparent 99%); }
+  .listener { position: fixed; right: 0; top: 50%; transform: translateY(-50%); width: min(48vw, 560px); opacity: .30; mix-blend-mode: screen; pointer-events: none; z-index: 0; mask-image: linear-gradient(to left, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to left, #000 60%, transparent 99%); }
+  .listener.mirror { right: auto; left: 0; transform: translateY(-50%) scaleX(-1); mask-image: linear-gradient(to right, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to right, #000 60%, transparent 99%); }
   @media (max-width: 640px) { .listener { width: 46vw; opacity: .20; } }
   .back { font-family: Arial, Helvetica, sans-serif; font-size: .85em; color: var(--muted); text-decoration: none; display: inline-block; margin-top: 18px; }
   .back:hover { color: #fff; }
@@ -97,6 +97,7 @@
       <a href="https://open.spotify.com/artist/4hhMuCL2MZktPqvQswqIvU" target="_blank" rel="noopener">Spotify</a>
       <a href="https://music.amazon.com/artists/B0H445M2S3" target="_blank" rel="noopener">Amazon Music</a>
       <a href="https://www.youtube.com/@BoromirAndDara" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.facebook.com/profile.php?id=61594986428261" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.instagram.com/boromiranddara/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.tiktok.com/@boromiranddara" target="_blank" rel="noopener">TikTok</a>
     </div>
