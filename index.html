@@ -29,7 +29,7 @@
     flex: 1 1 380px; max-width: 500px; text-align: left;
     background: #0b0d10; border: 1px solid #2a313a; border-radius: 8px; overflow: hidden;
   }
-  .card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+  .card img, .card video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
   .card-body { padding: 22px 24px 26px; }
   .card .kind { font-family: Arial, Helvetica, sans-serif; font-size: .75em; letter-spacing: .22em; text-transform: uppercase; color: #c96a2e; }
   .card h2 { font-size: 1.6em; letter-spacing: .08em; text-transform: uppercase; margin: 8px 0 6px; font-weight: normal; }
@@ -64,7 +64,7 @@
     </div>
 
     <div class="card">
-      <img src="assets/banner-boromir-dara.png" alt="Boromir & Dara — Slavic banner">
+      <video autoplay muted loop playsinline poster="assets/banner-boromir-dara.png"><source src="assets/banner-boromir-dara.mp4" type="video/mp4"></video>
       <div class="card-body">
         <div class="kind">Slavic — Boromir &amp; Dara</div>
         <h2>Boromir &amp; Dara</h2>
