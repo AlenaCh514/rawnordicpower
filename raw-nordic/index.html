@@ -29,8 +29,8 @@
     pointer-events: none;
   }
   .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; z-index: 1; }
-  .listener { position: fixed; right: 0; bottom: 0; width: min(48vw, 560px); opacity: .30; mix-blend-mode: screen; pointer-events: none; z-index: 0; mask-image: linear-gradient(to left, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to left, #000 60%, transparent 99%); }
-  .listener.mirror { right: auto; left: 0; transform: scaleX(-1); mask-image: linear-gradient(to right, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to right, #000 60%, transparent 99%); }
+  .listener { position: fixed; right: 0; top: 50%; transform: translateY(-50%); width: min(48vw, 560px); opacity: .30; mix-blend-mode: screen; pointer-events: none; z-index: 0; mask-image: linear-gradient(to left, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to left, #000 60%, transparent 99%); }
+  .listener.mirror { right: auto; left: 0; transform: translateY(-50%) scaleX(-1); mask-image: linear-gradient(to right, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to right, #000 60%, transparent 99%); }
   @media (max-width: 640px) { .listener { width: 46vw; opacity: .20; } }
   .back { font-family: Arial, Helvetica, sans-serif; font-size: .85em; color: var(--muted); text-decoration: none; display: inline-block; margin-top: 18px; }
   .back:hover { color: #fff; }
@@ -52,6 +52,18 @@
   .btn.ghost { background: transparent; color: var(--ember-bright); border-color: var(--ember); }
   .btn.steel { background: transparent; color: var(--steel); border-color: var(--line); }
   .btn:hover { filter: brightness(1.15); }
+  .songs-hero { background: linear-gradient(135deg, rgba(201,106,46,.18), rgba(201,106,46,.05)); border: 1px solid var(--ember); border-radius: 8px; padding: 26px 28px; text-align: center; }
+  .songs-hero h2 { border-bottom: none; margin-bottom: 8px; padding-bottom: 0; font-size: 1.7em; }
+  .songs-hero p { color: var(--text); font-size: 1.05em; }
+  .songs-hero .btn { margin-top: 18px; padding: 13px 30px; font-size: .95em; }
+  .carousel-wrap { position: relative; }
+  .car-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: rgba(20,24,29,.85); color: var(--ember-bright); font-size: 1.7em; line-height: 1; cursor: pointer; font-family: Arial, Helvetica, sans-serif; }
+  .car-arrow:hover { border-color: var(--ember); }
+  .car-arrow.prev { left: 6px; }
+  .car-arrow.next { right: 6px; }
+  .car-arrow:disabled { opacity: .25; cursor: default; }
+  .car-count { text-align: center; color: var(--muted); font-family: Arial, Helvetica, sans-serif; font-size: .8em; letter-spacing: .08em; margin-top: 2px; }
+  @media (max-width: 640px) { .car-arrow { width: 36px; height: 36px; font-size: 1.4em; } }
   .carousel { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 54px calc(50% - 120px); perspective: 1100px; }
   .carousel::-webkit-scrollbar { height: 8px; }
   .carousel::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
@@ -88,18 +100,17 @@
   <div class="rune-div">ᚱ ᚨ ᚹ &nbsp;ᚾ ᛟ ᚱ ᛞ ᛁ ᚲ</div>
   <img class="banner" src="assets/banner.png" alt="Raw Nordic Power — YouTube banner">
 
-  <section>
+  <section class="songs-hero">
     <h2>Songs</h2>
-    <p class="note">Full list of songs with lyrics — open a song and sing along with Ragna.</p>
-    <div class="btn-row">
-      <a class="btn" href="songs.html">All Songs</a>
-      <a class="btn ghost" href="songs.html">Sing Along</a>
-    </div>
+    <p>All songs with lyrics — listen and sing along with Ragna</p>
+    <a class="btn" href="songs.html">All Songs →</a>
   </section>
 
   <section>
     <h2>Videos</h2>
-    <div class="carousel">
+    <div class="carousel-wrap">
+      <button class="car-arrow prev" type="button" aria-label="Previous">‹</button>
+      <div class="carousel">
       <div class="v-card"><a href="https://www.youtube.com/watch?v=Mh4dkIk5f4k" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Mh4dkIk5f4k/hqdefault.jpg" alt="THE ISLAND OF THE DAMNED"><div class="t">THE ISLAND OF THE DAMNED</div></a></div>
       <div class="v-card"><a href="https://www.youtube.com/watch?v=MhtQZtACJLg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/MhtQZtACJLg/hqdefault.jpg" alt="THE FINAL BATTLE BEGINS!"><div class="t">THE FINAL BATTLE BEGINS!</div></a></div>
       <div class="v-card"><a href="https://www.youtube.com/watch?v=PKjgEfUN7OY" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/PKjgEfUN7OY/hqdefault.jpg" alt="NEVER GIVE UP"><div class="t">NEVER GIVE UP</div></a></div>
@@ -113,14 +124,22 @@
       <div class="v-card"><a href="https://www.youtube.com/watch?v=W3xrZftW6M4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/W3xrZftW6M4/hqdefault.jpg" alt="I AM RAGNA"><div class="t">I AM RAGNA</div></a></div>
       <div class="v-card"><a href="https://www.youtube.com/watch?v=SerIWKykvUQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SerIWKykvUQ/hqdefault.jpg" alt="STOLEN DRAKKAR"><div class="t">STOLEN DRAKKAR</div></a></div>
       <div class="v-card more"><a href="https://www.youtube.com/@RawNordicPower/videos" target="_blank" rel="noopener"><div class="more-t"><b>Want more?</b><span>All videos on YouTube →</span></div></a></div>
+      </div>
+      <button class="car-arrow next" type="button" aria-label="Next">›</button>
+      <div class="car-count"></div>
     </div>
   </section>
 
   <section>
     <h2>Albums</h2>
-    <div class="carousel">
+    <div class="carousel-wrap">
+      <button class="car-arrow prev" type="button" aria-label="Previous">‹</button>
+      <div class="carousel">
       <div class="v-card"><a href="https://www.youtube.com/watch?v=OvzHhhbpYHs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/OvzHhhbpYHs/hqdefault.jpg" alt="THE NORTH AWAKENS"><div class="t"><b>THE NORTH AWAKENS</b><span>Viking folk music album — watch on YouTube</span></div></a></div>
       <div class="v-card"><a href="https://www.youtube.com/watch?v=AsbI8qIt9Bw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/AsbI8qIt9Bw/hqdefault.jpg" alt="Iron Rhythm of the North"><div class="t"><b>Iron Rhythm of the North</b><span>40-min workout mix — watch on YouTube</span></div></a></div>
+      </div>
+      <button class="car-arrow next" type="button" aria-label="Next">›</button>
+      <div class="car-count"></div>
     </div>
   </section>
 
@@ -163,6 +182,11 @@ document.getElementById('support-btn').addEventListener('click', function(){
   if (!cars.length) return;
   cars.forEach(function(car){
   var cards = Array.prototype.slice.call(car.querySelectorAll('.v-card'));
+  var wrap = car.parentElement;
+  var prevBtn = wrap ? wrap.querySelector('.car-arrow.prev') : null;
+  var nextBtn = wrap ? wrap.querySelector('.car-arrow.next') : null;
+  var countEl = wrap ? wrap.querySelector('.car-count') : null;
+  var total = cards.length;
   var isTouch = window.matchMedia('(hover: none)').matches;
   var ticking = false;
   function centerOf(el){ var r = el.getBoundingClientRect(); return r.left + r.width / 2; }
@@ -176,6 +200,9 @@ document.getElementById('support-btn').addEventListener('click', function(){
       if (Math.abs(d) < bestD) { bestD = Math.abs(d); best = c; }
     });
     cards.forEach(function(c){ c.classList.toggle('active', c === best); });
+    if(countEl) countEl.textContent = (cards.indexOf(best)+1) + ' of ' + total;
+    if(prevBtn) prevBtn.disabled = (best === cards[0]);
+    if(nextBtn) nextBtn.disabled = (best === cards[cards.length-1]);
   }
   function scheduleUpdate(){
     if (!ticking) { ticking = true; requestAnimationFrame(update); }
@@ -196,6 +223,10 @@ document.getElementById('support-btn').addEventListener('click', function(){
       });
     }
   });
+  function activeIndex(){ var idx = 0; cards.forEach(function(c,i){ if(c.classList.contains('active')) idx = i; }); return idx; }
+  function go(dir){ var i = activeIndex() + dir; if(i < 0) i = 0; if(i > total-1) i = total-1; centerCard(cards[i]); }
+  if(prevBtn) prevBtn.addEventListener('click', function(){ go(-1); });
+  if(nextBtn) nextBtn.addEventListener('click', function(){ go(1); });
   car.addEventListener('scroll', scheduleUpdate, { passive: true });
   window.addEventListener('resize', scheduleUpdate);
   update();
