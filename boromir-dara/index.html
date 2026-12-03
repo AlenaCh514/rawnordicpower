@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boromir &amp; Dara — славянский дарк-фолк</title>
+<meta name="description" content="Boromir & Dara — славянский дарк-фолк: песни, тексты, видео и альбомы. Скачать песни бесплатно.">
+<style>
+  :root {
+    --bg: #0b0d10; --panel: #14181d; --panel2: #1a1f26; --line: #2a313a;
+    --text: #e8e4dc; --muted: #9aa5b1; --ember: #c96a2e; --ember-bright: #e0a458; --steel: #7d8a99;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; }
+  body::before {
+    content: ""; position: fixed; inset: 0;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgba(201,106,46,.16), transparent),
+      radial-gradient(ellipse 60% 40% at 50% 110%, rgba(70,90,110,.12), transparent);
+    pointer-events: none;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; }
+  .back { font-family: Arial, Helvetica, sans-serif; font-size: .85em; color: var(--muted); text-decoration: none; display: inline-block; margin-top: 18px; }
+  .back:hover { color: #fff; }
+  header { text-align: center; padding: 28px 0 10px; }
+  header img { width: 150px; height: 150px; border-radius: 50%; border: 2px solid var(--line); box-shadow: 0 0 40px rgba(0,0,0,.7); }
+  header h1 { font-size: 2.1em; letter-spacing: .1em; margin-top: 16px; text-transform: uppercase; font-weight: normal; }
+  header p { color: var(--muted); font-style: italic; margin-top: 6px; }
+  .rune-div { text-align: center; color: var(--ember); letter-spacing: .6em; margin: 18px 0; font-size: 1.1em; }
+  .banner { width: 100%; border-radius: 8px; display: block; margin: 6px 0 26px; }
+  section { margin-bottom: 38px; }
+  h2 { font-size: 1.4em; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 14px; border-bottom: 1px solid var(--line); padding-bottom: 8px; font-weight: normal; }
+  .note { color: var(--muted); font-size: .95em; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .btn {
+    font-family: Arial, Helvetica, sans-serif; font-size: .82em; letter-spacing: .08em; text-transform: uppercase;
+    display: inline-block; padding: 9px 16px; border-radius: 3px; text-decoration: none; cursor: pointer;
+    border: 1px solid var(--ember); color: #fff; background: var(--ember);
+  }
+  .btn.ghost { background: transparent; color: var(--ember-bright); border-color: var(--ember); }
+  .btn.steel { background: transparent; color: var(--steel); border-color: var(--line); }
+  .btn:hover { filter: brightness(1.15); }
+  .carousel { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+  .carousel::-webkit-scrollbar { height: 8px; }
+  .carousel::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
+  .v-card { flex: 0 0 240px; scroll-snap-align: start; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .v-card a { text-decoration: none; color: inherit; display: block; }
+  .v-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+  .v-card .t { padding: 10px 12px; font-size: .85em; line-height: 1.4; }
+  .albums { display: flex; flex-wrap: wrap; gap: 14px; }
+  .album-card { flex: 1 1 300px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .album-card a { text-decoration: none; color: inherit; display: block; }
+  .album-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+  .album-card .t { padding: 12px 14px; }
+  .album-card .t b { display: block; font-size: 1.05em; letter-spacing: .04em; }
+  .album-card .t span { color: var(--muted); font-size: .85em; }
+  footer { text-align: center; color: var(--muted); font-size: .95em; margin-top: 40px; }
+  .footer-logo { width: 84px; height: 84px; border-radius: 50%; border: 1px solid var(--line); display: block; margin: 0 auto 12px; }
+  .footer-links { margin: 10px 0; }
+  .footer-links a { color: var(--ember-bright); text-decoration: none; margin: 0 8px; }
+  .footer-links a:hover { text-decoration: underline; }
+  .support-note { display: none; background: var(--panel2); border: 1px solid var(--line); border-radius: 6px; padding: 14px 18px; margin-top: 14px; color: var(--muted); max-width: 480px; margin-left: auto; margin-right: auto; }
+  .support-note.show { display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../">← Raw Power</a>
+  <header>
+    <img src="assets/avatar-boromir-dara.jpg" alt="Boromir & Dara">
+    <h1>Boromir &amp; Dara</h1>
+    <p>Славянский дарк-фолк — песни о воинах, чести и дороге домой</p>
+  </header>
+  <div class="rune-div">ᛒ ᛟ ᚱ ᛟ ᛗ ᛁ ᚱ</div>
+  <img class="banner" src="assets/banner-boromir-dara.png" alt="Boromir & Dara — баннер канала">
+
+  <section>
+    <h2>Песни</h2>
+    <p class="note">Полный список песен с текстами — открывай песню и пой вместе с нами. Песни можно скачать бесплатно.</p>
+    <div class="btn-row">
+      <a class="btn" href="songs.html">Все песни</a>
+      <a class="btn ghost" href="songs.html">Поём вместе</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Видео</h2>
+    <div class="carousel">
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=RSlcS-wifTI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/RSlcS-wifTI/hqdefault.jpg" alt="Не держи меня, Батя"><div class="t">Не держи меня, Батя</div></a></div>
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=LXjMphyg77s" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/LXjMphyg77s/hqdefault.jpg" alt="А кто вам право дал меня судить"><div class="t">А кто вам право дал меня судить</div></a></div>
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=iwoS2Y7mH-0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/iwoS2Y7mH-0/hqdefault.jpg" alt="Мама-матушка, не плачь"><div class="t">Мама-матушка, не плачь</div></a></div>
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=YKDvzWwtVu0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/YKDvzWwtVu0/hqdefault.jpg" alt="Семаргл"><div class="t">Семаргл</div></a></div>
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=ejmodNw4jmQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/ejmodNw4jmQ/hqdefault.jpg" alt="А на пороге стоял отец"><div class="t">А на пороге стоял отец</div></a></div>
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=563OSnRaZpI" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/563OSnRaZpI/hqdefault.jpg" alt="Моё безбашенное детство"><div class="t">Моё безбашенное детство</div></a></div>
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=uKFGkD7GqEg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/uKFGkD7GqEg/hqdefault.jpg" alt="Я всё пройду"><div class="t">Я всё пройду</div></a></div>
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=raxEN8eQJXw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/raxEN8eQJXw/hqdefault.jpg" alt="Еду я домой"><div class="t">Еду я домой</div></a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Альбомы</h2>
+    <div class="albums">
+      <div class="album-card"><a href="https://www.youtube.com/watch?v=uKFGkD7GqEg" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/uKFGkD7GqEg/hqdefault.jpg" alt="Я всё пройду — часовой альбом"><div class="t"><b>Я всё пройду</b><span>Часовой альбом — смотреть на YouTube</span></div></a></div>
+      <div class="album-card"><a href="https://www.youtube.com/watch?v=L344J9HkqZE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/L344J9HkqZE/hqdefault.jpg" alt="Кровь и память — полный альбом"><div class="t"><b>Кровь и память</b><span>Полный альбом — смотреть на YouTube</span></div></a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>О нас</h2>
+    <p>Boromir &amp; Dara — славянский дарк-фолк: песни о воинах, чести, любви и дороге домой.</p>
+    <p style="margin-top:12px;">Боромир — воин. Дара — его свет. Музыка и образы созданы с помощью искусственного интеллекта — честно и открыто.</p>
+  </section>
+
+  <footer>
+    <img class="footer-logo" src="assets/avatar-boromir-dara.jpg" alt="Boromir & Dara">
+    <div class="footer-links">
+      <a href="https://open.spotify.com/artist/4hhMuCL2MZktPqvQswqIvU" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://music.amazon.com/artists/B0H445M2S3" target="_blank" rel="noopener">Amazon Music</a>
+      <a href="https://www.youtube.com/@BoromirAndDara" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/boromiranddara/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@boromiranddara" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <div class="btn-row" style="justify-content:center;">
+      <button class="btn steel" id="support-btn">Помочь артисту</button>
+    </div>
+    <div class="support-note" id="support-note">Ссылка для поддержки артиста скоро появится.</div>
+    <p style="margin-top:16px;">Boromir &amp; Dara — славянский дарк-фолк.</p>
+  </footer>
+</div>
+<script>
+document.getElementById('support-btn').addEventListener('click', function(){
+  document.getElementById('support-note').classList.toggle('show');
+});
+</script>
+</body>
+</html>

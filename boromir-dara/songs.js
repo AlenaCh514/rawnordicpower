@@ -1,0 +1,205 @@
+/* ============================================================
+   BOROMIR & DARA — СПИСОК ПЕСЕН
+   ------------------------------------------------------------
+   КАК ДОБАВИТЬ НОВУЮ ПЕСНЮ САМОЙ (без Muse):
+   1. Положи MP3-файл песни в папку audio/ рядом с этим файлом.
+   2. Скопируй блок одной песни ниже (от { до },) и вставь его
+      после последнего блока, перед закрывающей скобкой ];
+   3. Поменяй в скопированном блоке:
+      - id: короткое имя песни латиницей, без пробелов
+      - title: название песни, как оно показывается на сайте
+      - mp3: имя MP3-файла в папке audio/ (ссылка уже закодирована)
+      - video: ссылка на клип на YouTube (или "" если пока нет)
+      - lyrics: текст песни между обратными кавычками `
+        (пусто — показывается «Текст скоро появится»)
+   4. Сохрани файл — песня сама появится на сайте.
+   Кнопка «Помочь артисту» пока без ссылки — она появится,
+   когда будет ссылка для донатов.
+   ============================================================ */
+
+/* Ссылки на магазины — внизу сайта, просто словами.
+   Пустая строка "" — ссылка не показывается. */
+const LINKS = {
+  spotify: "https://open.spotify.com/artist/4hhMuCL2MZktPqvQswqIvU",
+  apple: "",
+  amazon: "https://music.amazon.com/artists/B0H445M2S3",
+  youtube: "https://www.youtube.com/@BoromirAndDara"
+};
+
+const SONGS = [
+  {
+    id: "legenda-o-semargle",
+    title: "Легенда о Семаргле",
+    mp3: "audio/1%D0%BB%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%20%D0%BE%20%D1%81%D0%B5%D0%BC%D0%B0%D1%80%D0%B3%D0%BB%D0%B5.mp3",
+    video: "https://www.youtube.com/watch?v=YKDvzWwtVu0",
+    lyrics: ``
+  },
+  {
+    id: "kto-vam-pravo-dal",
+    title: "А кто вам право дал меня судить",
+    mp3: "audio/%D0%90%20%D0%BA%D1%82%D0%BE%20%D0%B2%D0%B0%D0%BC%20%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%20%D0%B4%D0%B0%D0%BB%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C....mp3",
+    video: "https://www.youtube.com/watch?v=LXjMphyg77s",
+    lyrics: ``
+  },
+  {
+    id: "na-poroge-stoyal-otets",
+    title: "А на пороге стоял отец",
+    mp3: "audio/%D0%90%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D1%80%D0%BE%D0%B3%D0%B5%20%D1%81%D1%82%D0%BE%D1%8F%D0%BB%20%D0%BE%D1%82%D0%B5%D1%86.mp3",
+    video: "https://www.youtube.com/watch?v=ejmodNw4jmQ",
+    lyrics: ``
+  },
+  {
+    id: "arinushka-arinka",
+    title: "Аринушка-Аринка",
+    mp3: "audio/%D0%90%D1%80%D0%B8%D0%BD%D1%83%D1%88%D0%BA%D0%B0%20-%20%D0%90%D1%80%D0%B8%D0%BD%D0%BA%D0%B0.mp3",
+    video: "https://www.youtube.com/watch?v=FKN4dn-fZLI",
+    lyrics: ``
+  },
+  {
+    id: "v-boy",
+    title: "В бой",
+    mp3: "audio/%D0%92%20%D0%B1%D0%BE%D0%B9.mp3",
+    video: "",
+    lyrics: ``
+  },
+  {
+    id: "vstrechay-menya-rodnaya-storona",
+    title: "Встречай меня, родная сторона!",
+    mp3: "audio/%D0%92%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0%D0%B9%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0%21.mp3",
+    video: "https://www.youtube.com/watch?v=RFiu1Bf-iXk",
+    lyrics: ``
+  },
+  {
+    id: "vurdalak",
+    title: "Вурдалак",
+    mp3: "audio/%D0%92%D1%83%D1%80%D0%B0%D0%B4%D0%B0%D0%BB%D0%B0%D0%BA.mp3",
+    video: "https://www.youtube.com/watch?v=89dn7F2rO18",
+    lyrics: ``
+  },
+  {
+    id: "moy-syn-nikogda-ne-budet-mnoy",
+    title: "Мой сын никогда не будет мной",
+    mp3: "audio/%D0%9C%D0%BE%D0%B9%20%D1%81%D1%8B%D0%BD%20%D0%BD%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BD%D0%B5%20%D0%B1%D1%83%D0%B4%D0%B5%D1%82%20%D0%BC%D0%BD%D0%BE%D0%B9..mp3",
+    video: "",
+    lyrics: ``
+  },
+  {
+    id: "ne-derzhi-menya-batya",
+    title: "Не держи меня, Батя",
+    mp3: "audio/%D0%9D%D0%B5%20%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%91%D0%B0%D1%82%D1%8F.mp3",
+    video: "https://www.youtube.com/watch?v=RSlcS-wifTI",
+    lyrics: ``
+  },
+  {
+    id: "po-kalinovu-mostu",
+    title: "По Калинову мосту",
+    mp3: "audio/%D0%9F%D0%BE%20%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%83%20%D0%9C%D0%BE%D1%81%D1%82%D1%83%20%28Slavic%20Dark%20Folk%29.mp3",
+    video: "https://www.youtube.com/watch?v=Fntmvv06GGg",
+    lyrics: ``
+  },
+  {
+    id: "rusalka",
+    title: "Русалка",
+    mp3: "audio/%D0%A0%D1%83%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.mp3",
+    video: "https://www.youtube.com/watch?v=E3KQbnFm254",
+    lyrics: ``
+  },
+  {
+    id: "severnyy-veter",
+    title: "Северный ветер",
+    mp3: "audio/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B2%D0%B5%D1%82%D0%B5%D1%80.mp3",
+    video: "https://www.youtube.com/watch?v=UYiWqKysnlY",
+    lyrics: ``
+  },
+  {
+    id: "smerti-net",
+    title: "Смерти нет",
+    mp3: "audio/%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D0%B8%20%D0%BD%D0%B5%D1%82.mp3",
+    video: "https://www.youtube.com/watch?v=Tq3knJMrO20",
+    lyrics: ``
+  },
+  {
+    id: "ya-vse-ravno-vernus",
+    title: "Я всё равно вернусь",
+    mp3: "audio/%D0%AF%20%D0%B2%D1%81%D0%B5%20%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%20%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%81%D1%8C.mp3",
+    video: "",
+    lyrics: ``
+  },
+  {
+    id: "ya-tebya-dozhdus",
+    title: "Я тебя дождусь",
+    mp3: "audio/%D0%AF%20%D1%82%D0%B5%D0%B1%D1%8F%20%D0%B4%D0%BE%D0%B6%D0%B4%D1%83%D1%81%D1%8C.mp3",
+    video: "https://www.youtube.com/watch?v=J2KNX41zW-4",
+    lyrics: ``
+  },
+  {
+    id: "vedunya-deva-lesnaya",
+    title: "Ведунья, дева лесная",
+    mp3: "audio/%D0%B2%D0%B5%D0%B4%D1%83%D0%BD%D1%8C%D1%8F%20%D0%B4%D0%B5%D0%B2%D0%B0%20%D0%BB%D0%B5%D1%81%D0%BD%D0%B0%D1%8F.mp3",
+    video: "",
+    lyrics: ``
+  },
+  {
+    id: "edu-ya-domoy",
+    title: "Еду я домой",
+    mp3: "audio/%D0%B5%D0%B4%D1%83%20%D1%8F%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9.mp3",
+    video: "https://www.youtube.com/watch?v=raxEN8eQJXw",
+    lyrics: ``
+  },
+  {
+    id: "klyatva-na-pepelishche",
+    title: "Клятва на пепелище",
+    mp3: "audio/%D0%BA%D0%BB%D1%8F%D1%82%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%BF%D0%B5%D0%BF%D0%B5%D0%BB%D0%B8%D1%89%D0%B5.mp3",
+    video: "https://www.youtube.com/watch?v=qRBv8lCJ5AM",
+    lyrics: ``
+  },
+  {
+    id: "mama-matushka-ne-plach",
+    title: "Мама-матушка, не плачь",
+    mp3: "audio/%D0%BC%D0%B0%D0%BC%D0%B0-%D0%BC%D0%B0%D1%82%D1%83%D1%88%D0%BA%D0%B0%20%D0%BD%D0%B5%20%D0%BF%D0%BB%D0%B0%D1%87%D1%8C.mp3",
+    video: "https://www.youtube.com/watch?v=iwoS2Y7mH-0",
+    lyrics: ``
+  },
+  {
+    id: "minuta-do-boya",
+    title: "Минута до боя",
+    mp3: "audio/%D0%BC%D0%B8%D0%BD%D1%83%D1%82%D0%B0%20%D0%B4%D0%BE%20%D0%B1%D0%BE%D1%8F.mp3",
+    video: "",
+    lyrics: ``
+  },
+  {
+    id: "moe-bezbashennoe-detstvo",
+    title: "Моё безбашенное детство",
+    mp3: "audio/%D0%BC%D0%BE%D0%B5%20%D0%B1%D0%B5%D0%B7%D0%B1%D0%B0%D1%88%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%B4%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%BE%281%29.mp3",
+    video: "https://www.youtube.com/watch?v=563OSnRaZpI",
+    lyrics: ``
+  },
+  {
+    id: "my-volki",
+    title: "Мы волки",
+    mp3: "audio/%D0%BC%D1%8B%20%D0%B2%D0%BE%D0%BB%D0%BA%D0%B8.mp3",
+    video: "https://www.youtube.com/watch?v=5T-0uA5PX4Y",
+    lyrics: ``
+  },
+  {
+    id: "ottsovskaya-molitva",
+    title: "Отцовская молитва",
+    mp3: "audio/%D0%BE%D1%82%D1%86%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0%202.mp3",
+    video: "https://www.youtube.com/watch?v=WZYYLsO7xmA",
+    lyrics: ``
+  },
+  {
+    id: "razbey-koleso-voyny",
+    title: "Разбей колесо войны",
+    mp3: "audio/%D1%80%D0%B0%D0%B7%D0%B1%D0%B5%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%BE%20%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B.mp3",
+    video: "https://www.youtube.com/watch?v=XTdPpVSvizE",
+    lyrics: ``
+  },
+  {
+    id: "shalnoy",
+    title: "Шальной",
+    mp3: "audio/%D1%88%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B9.mp3",
+    video: "https://www.youtube.com/watch?v=BHWy8ltoKes",
+    lyrics: ``
+  },
+];
