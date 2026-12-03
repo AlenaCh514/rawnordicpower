@@ -118,6 +118,7 @@ const SONGS = [
     title: "Русалка",
     mp3: "audio/%D0%A0%D1%83%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.mp3",
     video: "https://www.youtube.com/watch?v=E3KQbnFm254",
+    cover: "assets/covers/rusalka.jpg",
     lyrics: ``
   },
   {
