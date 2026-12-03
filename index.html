@@ -17,7 +17,9 @@
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #000; color: #e8e4dc; font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; min-height: 100vh; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 48px 20px 40px; text-align: center; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 48px 20px 40px; text-align: center; position: relative; z-index: 1; }
+  .listener { position: fixed; right: 0; bottom: 0; width: min(44vw, 480px); opacity: .18; mix-blend-mode: screen; pointer-events: none; z-index: 0; mask-image: linear-gradient(to left, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to left, #000 60%, transparent 99%); }
+  @media (max-width: 640px) { .listener { width: 62vw; opacity: .14; } }
   h1 { font-size: 3em; letter-spacing: .22em; text-transform: uppercase; font-weight: normal; }
   .tagline { color: #9aa5b1; font-style: italic; margin-top: 8px; }
   .rune-div { color: #c96a2e; letter-spacing: .6em; margin: 22px 0 34px; font-size: 1.1em; }
@@ -42,6 +44,7 @@
 </style>
 </head>
 <body>
+<video class="listener" autoplay muted loop playsinline poster="assets/listener.png" aria-hidden="true"><source src="assets/listener.mp4" type="video/mp4"></video>
 <div class="wrap">
   <h1>Raw Power</h1>
   <p class="tagline">Two worlds. One fire.</p>
@@ -73,5 +76,9 @@
     <p>Raw Nordic Power &middot; Boromir &amp; Dara</p>
   </footer>
 </div>
+<script>
+  var lv = document.querySelector('video.listener');
+  if (lv) { lv.playbackRate = 0.4; lv.play().catch(function(){}); }
+</script>
 </body>
 </html>
