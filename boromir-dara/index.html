@@ -49,10 +49,12 @@
   .btn.ghost { background: transparent; color: var(--ember-bright); border-color: var(--ember); }
   .btn.steel { background: transparent; color: var(--steel); border-color: var(--line); }
   .btn:hover { filter: brightness(1.15); }
-  .carousel { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+  .carousel { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 54px calc(50% - 120px); perspective: 1100px; }
   .carousel::-webkit-scrollbar { height: 8px; }
   .carousel::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
-  .v-card { flex: 0 0 240px; scroll-snap-align: start; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .v-card { flex: 0 0 240px; scroll-snap-align: center; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; transform: rotateY(38deg) scale(.88); opacity: .55; transform-origin: center center; transition: transform .4s ease, opacity .4s ease, box-shadow .4s ease; will-change: transform; }
+  .v-card.tilt-right { transform: rotateY(-38deg) scale(.88); }
+  .v-card.active { transform: rotateY(0deg) scale(1); opacity: 1; box-shadow: 0 14px 44px rgba(0,0,0,.65); }
   .v-card a { text-decoration: none; color: inherit; display: block; }
   .v-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
   .v-card .t { padding: 10px 12px; font-size: .85em; line-height: 1.4; }
@@ -140,6 +142,51 @@
 document.getElementById('support-btn').addEventListener('click', function(){
   document.getElementById('support-note').classList.toggle('show');
 });
+
+/* Coverflow carousel: hovered/tapped card slides to the center and straightens,
+   side cards stay tilted in 3D. Links keep working: on touch, first tap centers
+   the card, second tap follows the link. */
+(function(){
+  var car = document.querySelector('.carousel');
+  if (!car) return;
+  var cards = Array.prototype.slice.call(car.querySelectorAll('.v-card'));
+  var isTouch = window.matchMedia('(hover: none)').matches;
+  var ticking = false;
+  function centerOf(el){ var r = el.getBoundingClientRect(); return r.left + r.width / 2; }
+  function update(){
+    ticking = false;
+    var cx = car.getBoundingClientRect().left + car.clientWidth / 2;
+    var best = null, bestD = Infinity;
+    cards.forEach(function(c){
+      var d = centerOf(c) - cx;
+      c.classList.toggle('tilt-right', d > 0);
+      if (Math.abs(d) < bestD) { bestD = Math.abs(d); best = c; }
+    });
+    cards.forEach(function(c){ c.classList.toggle('active', c === best); });
+  }
+  function scheduleUpdate(){
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  function centerCard(card){
+    card.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+  }
+  cards.forEach(function(card){
+    card.addEventListener('mouseenter', function(){ centerCard(card); });
+    var link = card.querySelector('a');
+    if (link) {
+      link.addEventListener('focus', function(){ centerCard(card); });
+      link.addEventListener('click', function(e){
+        if (isTouch && !card.classList.contains('active')) {
+          e.preventDefault();
+          centerCard(card);
+        }
+      });
+    }
+  });
+  car.addEventListener('scroll', scheduleUpdate, { passive: true });
+  window.addEventListener('resize', scheduleUpdate);
+  update();
+})();
 </script>
 </body>
 </html>
