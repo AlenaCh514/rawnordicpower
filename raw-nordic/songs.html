@@ -28,7 +28,10 @@
       radial-gradient(ellipse 60% 40% at 50% 110%, rgba(70,90,110,.12), transparent);
     pointer-events: none;
   }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; z-index: 1; }
+  .listener { position: fixed; right: 0; bottom: 0; width: min(48vw, 560px); opacity: .18; mix-blend-mode: screen; pointer-events: none; z-index: 0; mask-image: linear-gradient(to left, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to left, #000 60%, transparent 99%); }
+  .listener.mirror { right: auto; left: 0; transform: scaleX(-1); mask-image: linear-gradient(to right, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to right, #000 60%, transparent 99%); }
+  @media (max-width: 640px) { .listener { width: 46vw; opacity: .14; } }
   .back { font-family: Arial, Helvetica, sans-serif; font-size: .85em; color: var(--muted); text-decoration: none; display: inline-block; margin-top: 18px; }
   .back:hover { color: #fff; }
   header { text-align: center; padding: 28px 0 10px; }
@@ -41,6 +44,7 @@
   .song-row .leader { flex: 1 1 40px; border-bottom: 2px dotted #555; height: 1px; min-width: 24px; }
   .song-row .btns { display: flex; gap: 8px; flex-shrink: 0; }
   .song-row .btn { width: 88px; padding: 6px 4px; font-size: .62em; text-align: center; white-space: nowrap; overflow: hidden; }
+  .song-row .btn.support-btn { width: 140px; }
   @media (max-width: 900px){ .song-row { flex-wrap: wrap; } .song-row .leader { display: none; } }
   .search { width: 100%; padding: 11px 14px; margin-bottom: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; color: var(--text); font-size: 1em; font-family: Arial, Helvetica, sans-serif; }
   .search::placeholder { color: var(--muted); }
@@ -54,6 +58,7 @@
   }
   .btn.ghost { background: transparent; color: var(--ember-bright); border-color: var(--ember); }
   .btn.steel { background: transparent; color: var(--steel); border-color: var(--line); }
+  .btn.spotify { background: transparent; color: #1ed760; border-color: #1ed760; }
   .btn.disabled { opacity: .45; cursor: default; }
   .btn:hover:not(.disabled) { filter: brightness(1.15); }
   .lyrics { white-space: pre-line; font-size: 1.08em; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 24px; }
@@ -68,6 +73,8 @@
 </style>
 </head>
 <body>
+<video class="listener" autoplay muted loop playsinline poster="../assets/listener.png" aria-hidden="true"><source src="../assets/listener.mp4" type="video/mp4"></video>
+<video class="listener mirror" autoplay muted loop playsinline poster="../assets/listener.png" aria-hidden="true"><source src="../assets/listener.mp4" type="video/mp4"></video>
 <div class="wrap">
   <a class="back" href="index.html">← Raw Nordic Power</a>
   <header>
@@ -78,6 +85,7 @@
   <main>
     <h2>Songs</h2>
     <input type="search" class="search" id="search-songs" placeholder="Search songs...">
+    <div class="support-note" id="support-note">A link to support the artist will appear here soon.</div>
     <div id="song-list"></div>
     <div id="lyrics-view" style="display:none;"></div>
   </main>
@@ -104,6 +112,10 @@ function videoBtn(song){
   if(!song.video) return '<span class="btn ghost disabled">Video — soon</span>';
   return '<a class="btn ghost" href="'+song.video+'" target="_blank" rel="noopener">Watch Video</a>';
 }
+function spotifyBtn(song){
+  if(!song.spotify) return '<span class="btn ghost spotify disabled">Spotify</span>';
+  return '<a class="btn ghost spotify" href="'+song.spotify+'" target="_blank" rel="noopener">Spotify</a>';
+}
 
 let searchQuery = '';
 function matchSong(s){
@@ -115,6 +127,8 @@ function renderSongs(){
     '<div class="song-row"><span class="num">'+(SONGS.indexOf(s)+1)+'.</span><span class="t">'+s.title+'</span><span class="leader"></span><span class="btns">' +
     '<a class="btn ghost" href="#'+s.id+'">Lyrics</a>' +
     (s.video ? '<a class="btn ghost" href="'+s.video+'" target="_blank" rel="noopener">Video</a>' : '<span class="btn ghost disabled">Video — soon</span>') +
+    spotifyBtn(s) +
+    supportBtn() +
     '</span></div>'
   ).join('') : '<p class="no-result">No songs found.</p>';
 }
@@ -128,7 +142,7 @@ function renderLyricsView(id){
   view.innerHTML =
     '<h3 style="font-size:1.2em;margin-bottom:14px;">'+s.title+'</h3>' +
     '<div class="lyrics">'+highlightChorus(s.lyrics)+'</div>' +
-    '<div class="btn-row">' + videoBtn(s) + supportBtn() + '</div>' +
+    '<div class="btn-row">' + videoBtn(s) + spotifyBtn(s) + supportBtn() + '</div>' +
     '<div class="support-note" id="support-note-song">A link to support the artist will appear here soon.</div>' +
     '<div class="btn-row"><a class="btn ghost" href="#">← All songs</a></div>';
 }
@@ -146,7 +160,7 @@ function highlightChorus(text){
 document.addEventListener('click', e=>{
   if(e.target.classList && e.target.classList.contains('support-btn')){
     const scope = e.target.closest('div');
-    const n = (scope && scope.parentElement && scope.parentElement.querySelector('.support-note')) || document.getElementById('support-note-song');
+    const n = (scope && scope.parentElement && scope.parentElement.querySelector('.support-note')) || document.getElementById('support-note');
     if(n) n.classList.toggle('show');
   }
 });
@@ -156,6 +170,9 @@ document.getElementById('search-songs').addEventListener('input', e=>{
 });
 window.addEventListener('hashchange', route);
 renderSongs(); route();
+
+/* Listener video: slow playback, same as the landing page. */
+document.querySelectorAll('video.listener').forEach(function(lv){ lv.playbackRate = 0.4; lv.play().catch(function(){}); });
 </script>
 </body>
 </html>
