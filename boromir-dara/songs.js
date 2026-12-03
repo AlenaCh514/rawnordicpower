@@ -69,6 +69,7 @@ const SONGS = [
     title: "В бой",
     mp3: "audio/%D0%92%20%D0%B1%D0%BE%D0%B9.mp3",
     video: "",
+    cover: "assets/covers/v-boy.jpg",
     lyrics: ``
   },
   {
@@ -85,6 +86,7 @@ const SONGS = [
     title: "Вурдалак",
     mp3: "audio/%D0%92%D1%83%D1%80%D0%B0%D0%B4%D0%B0%D0%BB%D0%B0%D0%BA.mp3",
     video: "https://www.youtube.com/watch?v=89dn7F2rO18",
+    cover: "assets/covers/vurdalak.jpg",
     lyrics: ``
   },
   {
@@ -177,6 +179,7 @@ const SONGS = [
     title: "Клятва на пепелище",
     mp3: "audio/%D0%BA%D0%BB%D1%8F%D1%82%D0%B2%D0%B0%20%D0%BD%D0%B0%20%D0%BF%D0%B5%D0%BF%D0%B5%D0%BB%D0%B8%D1%89%D0%B5.mp3",
     video: "https://www.youtube.com/watch?v=qRBv8lCJ5AM",
+    cover: "assets/covers/klyatva-na-pepelishche.jpg",
     lyrics: ``
   },
   {
