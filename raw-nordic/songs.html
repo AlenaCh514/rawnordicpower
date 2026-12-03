@@ -38,13 +38,16 @@
   header img { width: 110px; height: 110px; border-radius: 50%; border: 2px solid var(--line); box-shadow: 0 0 40px rgba(0,0,0,.7); }
   header h1 { font-size: 1.8em; letter-spacing: .14em; margin-top: 14px; text-transform: uppercase; font-weight: normal; }
   h2 { font-size: 1.4em; letter-spacing: .1em; text-transform: uppercase; margin: 22px 0 16px; border-bottom: 1px solid var(--line); padding-bottom: 8px; font-weight: normal; }
-  .song-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; margin-bottom: 2px; border-bottom: 1px solid var(--line); }
+  .song-row { display: flex; align-items: center; gap: 10px; padding: 9px 6px; margin-bottom: 2px; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; cursor: pointer; }
+  .song-row:hover { background: rgba(201,106,46,.08); }
+  .song-row:hover .t { color: var(--ember-bright); }
   .song-row .num { color: var(--ember); font-weight: bold; min-width: 28px; }
-  .song-row .t { font-size: .72em; letter-spacing: .05em; white-space: nowrap; }
+  .song-row .t { font-size: .95em; letter-spacing: .02em; }
   .song-row .leader { flex: 1 1 40px; border-bottom: 2px dotted #555; height: 1px; min-width: 24px; }
-  .song-row .btns { display: flex; gap: 8px; flex-shrink: 0; }
-  .song-row .btn { width: 88px; padding: 6px 4px; font-size: .62em; text-align: center; white-space: nowrap; overflow: hidden; }
-  .song-row .btn.support-btn { width: 140px; }
+  .song-row .chev { color: var(--muted); font-size: 1.3em; line-height: 1; flex-shrink: 0; }
+  .song-row:hover .chev { color: var(--ember-bright); }
+  .song-row .cover { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line); }
+  .lyrics-cover { width: 180px; height: 180px; border-radius: 8px; object-fit: cover; border: 1px solid var(--line); display: block; margin-bottom: 16px; }
   @media (max-width: 900px){ .song-row { flex-wrap: wrap; } .song-row .leader { display: none; } }
   .search { width: 100%; padding: 11px 14px; margin-bottom: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 4px; color: var(--text); font-size: 1em; font-family: Arial, Helvetica, sans-serif; }
   .search::placeholder { color: var(--muted); }
@@ -124,12 +127,7 @@ function matchSong(s){
 function renderSongs(){
   const list = SONGS.filter(matchSong);
   document.getElementById('song-list').innerHTML = list.length ? list.map(s =>
-    '<div class="song-row"><span class="num">'+(SONGS.indexOf(s)+1)+'.</span><span class="t">'+s.title+'</span><span class="leader"></span><span class="btns">' +
-    '<a class="btn ghost" href="#'+s.id+'">Lyrics</a>' +
-    (s.video ? '<a class="btn ghost" href="'+s.video+'" target="_blank" rel="noopener">Video</a>' : '<span class="btn ghost disabled">Video — soon</span>') +
-    spotifyBtn(s) +
-    supportBtn() +
-    '</span></div>'
+    '<a class="song-row" href="#'+s.id+'"><span class="num">'+(SONGS.indexOf(s)+1)+'.</span>' + (s.cover ? '<img class="cover" src="'+s.cover+'" alt="">' : '') + '<span class="t">'+s.title+'</span><span class="leader"></span><span class="chev">›</span></a>'
   ).join('') : '<p class="no-result">No songs found.</p>';
 }
 function renderLyricsView(id){
@@ -140,9 +138,10 @@ function renderLyricsView(id){
   if(!s){ list.style.display=''; if(search) search.style.display=''; view.style.display='none'; return; }
   list.style.display='none'; if(search) search.style.display='none'; view.style.display='';
   view.innerHTML =
+    (s.cover ? '<img class="lyrics-cover" src="'+s.cover+'" alt="'+s.title+'">' : '') +
     '<h3 style="font-size:1.2em;margin-bottom:14px;">'+s.title+'</h3>' +
     '<div class="lyrics">'+highlightChorus(s.lyrics)+'</div>' +
-    '<div class="btn-row">' + videoBtn(s) + spotifyBtn(s) + supportBtn() + '</div>' +
+    '<div class="btn-row">' + videoBtn(s) + spotifyBtn(s) + supportBtn() + '<button class="btn ghost copy-link-btn">Copy link</button></div>' +
     '<div class="support-note" id="support-note-song">A link to support the artist will appear here soon.</div>' +
     '<div class="btn-row"><a class="btn ghost" href="#">← All songs</a></div>';
 }
@@ -162,6 +161,12 @@ document.addEventListener('click', e=>{
     const scope = e.target.closest('div');
     const n = (scope && scope.parentElement && scope.parentElement.querySelector('.support-note')) || document.getElementById('support-note');
     if(n) n.classList.toggle('show');
+  }
+  if(e.target.classList && e.target.classList.contains('copy-link-btn')){
+    var btn = e.target;
+    var done = function(){ btn.textContent = 'Link copied'; setTimeout(function(){ btn.textContent = 'Copy link'; }, 2000); };
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(location.href).then(done, done); }
+    else { var ta = document.createElement('textarea'); ta.value = location.href; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch(_){} document.body.removeChild(ta); done(); }
   }
 });
 document.getElementById('search-songs').addEventListener('input', e=>{
