@@ -93,7 +93,7 @@ const SONGS = [
     id: "moy-syn-nikogda-ne-budet-mnoy",
     title: "Мой сын никогда не будет мной",
     mp3: "audio/%D0%9C%D0%BE%D0%B9%20%D1%81%D1%8B%D0%BD%20%D0%BD%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BD%D0%B5%20%D0%B1%D1%83%D0%B4%D0%B5%D1%82%20%D0%BC%D0%BD%D0%BE%D0%B9..mp3",
-    video: "",
+    video: "https://www.youtube.com/watch?v=INFbECAeiHk",
     cover: "assets/covers/moy-syn-nikogda-ne-budet-mnoy.jpg",
     lyrics: ``
   },
@@ -139,14 +139,6 @@ const SONGS = [
     video: "https://www.youtube.com/watch?v=Tq3knJMrO20",
     cover: "assets/covers/smerti-net.jpg",
     spotify: "https://open.spotify.com/track/2Ct9E9zCJOQytzlSt3Syj5",
-    lyrics: ``
-  },
-  {
-    id: "ya-vse-ravno-vernus",
-    title: "Я всё равно вернусь",
-    mp3: "audio/%D0%AF%20%D0%B2%D1%81%D0%B5%20%D1%80%D0%B0%D0%B2%D0%BD%D0%BE%20%D0%B2%D0%B5%D1%80%D0%BD%D1%83%D1%81%D1%8C.mp3",
-    video: "",
-    cover: "assets/covers/ya-vse-ravno-vernus.jpg",
     lyrics: ``
   },
   {
