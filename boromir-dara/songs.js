@@ -10,6 +10,10 @@
       - title: название песни, как оно показывается на сайте
       - mp3: имя MP3-файла в папке audio/ (ссылка уже закодирована)
       - video: ссылка на клип на YouTube (или "" если пока нет)
+      - cover: обложка песни, например "assets/covers/semargl.jpg"
+        (или "" если обложки нет)
+      - spotify: ссылка на песню в Spotify
+        (или "" если песни нет в Spotify)
       - lyrics: текст песни между обратными кавычками `
         (пусто — показывается «Текст скоро появится»)
    4. Сохрани файл — песня сама появится на сайте.
@@ -32,6 +36,8 @@ const SONGS = [
     title: "Легенда о Семаргле",
     mp3: "audio/1%D0%BB%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%20%D0%BE%20%D1%81%D0%B5%D0%BC%D0%B0%D1%80%D0%B3%D0%BB%D0%B5.mp3",
     video: "https://www.youtube.com/watch?v=YKDvzWwtVu0",
+    cover: "assets/covers/semargl.jpg",
+    spotify: "https://open.spotify.com/track/7jHUJqGKCRbwCxaHytsNGL",
     lyrics: ``
   },
   {
@@ -67,6 +73,8 @@ const SONGS = [
     title: "Встречай меня, родная сторона!",
     mp3: "audio/%D0%92%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B0%D0%B9%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0%21.mp3",
     video: "https://www.youtube.com/watch?v=RFiu1Bf-iXk",
+    cover: "assets/covers/vstrechay-menya-rodnaya-storona.jpg",
+    spotify: "https://open.spotify.com/track/59VGYaFrtIi32i2nVlc86U",
     lyrics: ``
   },
   {
@@ -88,6 +96,8 @@ const SONGS = [
     title: "Не держи меня, Батя",
     mp3: "audio/%D0%9D%D0%B5%20%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%91%D0%B0%D1%82%D1%8F.mp3",
     video: "https://www.youtube.com/watch?v=RSlcS-wifTI",
+    cover: "assets/covers/ne-derzhi-menya-batya.jpg",
+    spotify: "https://open.spotify.com/track/4ar62auQZgDHbC1XAu75Rj",
     lyrics: ``
   },
   {
@@ -95,6 +105,8 @@ const SONGS = [
     title: "По Калинову мосту",
     mp3: "audio/%D0%9F%D0%BE%20%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D1%83%20%D0%9C%D0%BE%D1%81%D1%82%D1%83%20%28Slavic%20Dark%20Folk%29.mp3",
     video: "https://www.youtube.com/watch?v=Fntmvv06GGg",
+    cover: "assets/covers/po-kalinovu-mostu.jpg",
+    spotify: "https://open.spotify.com/track/0rcbaK02SBfFv3LC6uOajk",
     lyrics: ``
   },
   {
@@ -109,6 +121,8 @@ const SONGS = [
     title: "Северный ветер",
     mp3: "audio/%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B2%D0%B5%D1%82%D0%B5%D1%80.mp3",
     video: "https://www.youtube.com/watch?v=UYiWqKysnlY",
+    cover: "assets/covers/severnyy-veter.jpg",
+    spotify: "https://open.spotify.com/track/2gARSbKjOIYVdDAPbA9sZ0",
     lyrics: ``
   },
   {
@@ -116,6 +130,8 @@ const SONGS = [
     title: "Смерти нет",
     mp3: "audio/%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D0%B8%20%D0%BD%D0%B5%D1%82.mp3",
     video: "https://www.youtube.com/watch?v=Tq3knJMrO20",
+    cover: "assets/covers/smerti-net.jpg",
+    spotify: "https://open.spotify.com/track/2Ct9E9zCJOQytzlSt3Syj5",
     lyrics: ``
   },
   {
@@ -130,6 +146,8 @@ const SONGS = [
     title: "Я тебя дождусь",
     mp3: "audio/%D0%AF%20%D1%82%D0%B5%D0%B1%D1%8F%20%D0%B4%D0%BE%D0%B6%D0%B4%D1%83%D1%81%D1%8C.mp3",
     video: "https://www.youtube.com/watch?v=J2KNX41zW-4",
+    cover: "assets/covers/ya-tebya-dozhdus.jpg",
+    spotify: "https://open.spotify.com/track/63Nnm2RR8b2Biam9hlo0jd",
     lyrics: ``
   },
   {
@@ -144,6 +162,8 @@ const SONGS = [
     title: "Еду я домой",
     mp3: "audio/%D0%B5%D0%B4%D1%83%20%D1%8F%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9.mp3",
     video: "https://www.youtube.com/watch?v=raxEN8eQJXw",
+    cover: "assets/covers/edu-ya-domoy.jpg",
+    spotify: "https://open.spotify.com/track/7pwnYihngvY0vXZzbLqbte",
     lyrics: ``
   },
   {
@@ -158,6 +178,8 @@ const SONGS = [
     title: "Мама-матушка, не плачь",
     mp3: "audio/%D0%BC%D0%B0%D0%BC%D0%B0-%D0%BC%D0%B0%D1%82%D1%83%D1%88%D0%BA%D0%B0%20%D0%BD%D0%B5%20%D0%BF%D0%BB%D0%B0%D1%87%D1%8C.mp3",
     video: "https://www.youtube.com/watch?v=iwoS2Y7mH-0",
+    cover: "assets/covers/matushka-ne-plach.jpg",
+    spotify: "https://open.spotify.com/track/6gcOu6btmtUMWGebpdUktS",
     lyrics: ``
   },
   {
@@ -165,6 +187,8 @@ const SONGS = [
     title: "Минута до боя",
     mp3: "audio/%D0%BC%D0%B8%D0%BD%D1%83%D1%82%D0%B0%20%D0%B4%D0%BE%20%D0%B1%D0%BE%D1%8F.mp3",
     video: "",
+    cover: "assets/covers/minuta-do-boya.jpg",
+    spotify: "https://open.spotify.com/track/4j3mrDi1BLrGc6Z12A6gFo",
     lyrics: ``
   },
   {
@@ -172,6 +196,8 @@ const SONGS = [
     title: "Моё безбашенное детство",
     mp3: "audio/%D0%BC%D0%BE%D0%B5%20%D0%B1%D0%B5%D0%B7%D0%B1%D0%B0%D1%88%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%B4%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%BE%281%29.mp3",
     video: "https://www.youtube.com/watch?v=563OSnRaZpI",
+    cover: "assets/covers/moyo-bezbashennoe-detstvo.jpg",
+    spotify: "https://open.spotify.com/track/5njZJ1BJe5lsMYFqpYkLIi",
     lyrics: ``
   },
   {
@@ -186,6 +212,8 @@ const SONGS = [
     title: "Отцовская молитва",
     mp3: "audio/%D0%BE%D1%82%D1%86%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0%202.mp3",
     video: "https://www.youtube.com/watch?v=WZYYLsO7xmA",
+    cover: "assets/covers/ottsovskaya-molitva.jpg",
+    spotify: "https://open.spotify.com/track/1r4vRCdwhH3PdYaIhLd0uS",
     lyrics: ``
   },
   {
@@ -193,6 +221,8 @@ const SONGS = [
     title: "Разбей колесо войны",
     mp3: "audio/%D1%80%D0%B0%D0%B7%D0%B1%D0%B5%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%B5%D1%81%D0%BE%20%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B.mp3",
     video: "https://www.youtube.com/watch?v=XTdPpVSvizE",
+    cover: "assets/covers/razbey-koleso-voyny.jpg",
+    spotify: "https://open.spotify.com/track/1AK2rJqDgHxDlvl59kn97J",
     lyrics: ``
   },
   {
