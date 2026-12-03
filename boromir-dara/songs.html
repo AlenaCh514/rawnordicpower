@@ -28,7 +28,10 @@
       radial-gradient(ellipse 60% 40% at 50% 110%, rgba(70,90,110,.12), transparent);
     pointer-events: none;
   }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; z-index: 1; }
+  .listener { position: fixed; right: 0; bottom: 0; width: min(48vw, 560px); opacity: .18; mix-blend-mode: screen; pointer-events: none; z-index: 0; mask-image: linear-gradient(to left, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to left, #000 60%, transparent 99%); }
+  .listener.mirror { right: auto; left: 0; transform: scaleX(-1); mask-image: linear-gradient(to right, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to right, #000 60%, transparent 99%); }
+  @media (max-width: 640px) { .listener { width: 46vw; opacity: .14; } }
   .back { font-family: Arial, Helvetica, sans-serif; font-size: .85em; color: var(--muted); text-decoration: none; display: inline-block; margin-top: 18px; }
   .back:hover { color: #fff; }
   header { text-align: center; padding: 28px 0 10px; }
@@ -40,7 +43,8 @@
   .song-row .t { font-size: .95em; letter-spacing: .02em; }
   .song-row .leader { flex: 1 1 40px; border-bottom: 2px dotted #555; height: 1px; min-width: 24px; }
   .song-row .btns { display: flex; gap: 6px; flex-shrink: 0; flex-wrap: wrap; }
-  .song-row .btn { padding: 6px 8px; font-size: .62em; text-align: center; white-space: nowrap; }
+  .song-row .btn { width: 88px; padding: 6px 4px; font-size: .62em; text-align: center; white-space: nowrap; overflow: hidden; }
+  .song-row .btn.support-btn { width: 118px; }
   .song-row .cover { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line); }
   .lyrics-cover { width: 180px; height: 180px; border-radius: 8px; object-fit: cover; border: 1px solid var(--line); display: block; margin-bottom: 16px; }
   @media (max-width: 900px){ .song-row { flex-wrap: wrap; } .song-row .leader { display: none; } }
@@ -70,6 +74,8 @@
 </style>
 </head>
 <body>
+<video class="listener" autoplay muted loop playsinline poster="../assets/listener.png" aria-hidden="true"><source src="../assets/listener.mp4" type="video/mp4"></video>
+<video class="listener mirror" autoplay muted loop playsinline poster="../assets/listener.png" aria-hidden="true"><source src="../assets/listener.mp4" type="video/mp4"></video>
 <div class="wrap">
   <a class="back" href="index.html">← Boromir &amp; Dara</a>
   <header>
@@ -105,11 +111,11 @@ function videoBtn(song){
   return '<a class="btn ghost" href="'+song.video+'" target="_blank" rel="noopener">Видео</a>';
 }
 function spotifyBtn(song){
-  if(!song.spotify) return '';
+  if(!song.spotify) return '<span class="btn ghost spotify disabled">Spotify</span>';
   return '<a class="btn ghost spotify" href="'+song.spotify+'" target="_blank" rel="noopener">Spotify</a>';
 }
 function dlBtn(song){
-  if(!song.mp3) return '';
+  if(!song.mp3) return '<span class="btn disabled">Скачать бесплатно</span>';
   return '<a class="btn" href="'+song.mp3+'" download="'+song.title+'.mp3">Скачать бесплатно</a>';
 }
 
@@ -122,7 +128,6 @@ function renderSongs(){
   const list = SONGS.filter(matchSong);
   document.getElementById('song-list').innerHTML = list.length ? list.map(s =>
     '<div class="song-row"><span class="num">'+(SONGS.indexOf(s)+1)+'.</span>' + (s.cover ? '<img class="cover" src="'+s.cover+'" alt="">' : '') + '<span class="t">'+esc(s.title)+'</span><span class="leader"></span><span class="btns">' +
-    dlBtn(s) +
     '<a class="btn ghost" href="#'+s.id+'">Текст</a>' +
     videoBtn(s) +
     spotifyBtn(s) +
@@ -163,6 +168,9 @@ document.getElementById('search-songs').addEventListener('input', e=>{
 });
 window.addEventListener('hashchange', route);
 renderSongs(); route();
+
+/* Listener video: slow playback, same as the landing page. */
+document.querySelectorAll('video.listener').forEach(function(lv){ lv.playbackRate = 0.4; lv.play().catch(function(){}); });
 </script>
 </body>
 </html>
