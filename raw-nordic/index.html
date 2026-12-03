@@ -28,7 +28,10 @@
       radial-gradient(ellipse 60% 40% at 50% 110%, rgba(70,90,110,.12), transparent);
     pointer-events: none;
   }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 60px; position: relative; z-index: 1; }
+  .listener { position: fixed; right: 0; bottom: 0; width: min(48vw, 560px); opacity: .18; mix-blend-mode: screen; pointer-events: none; z-index: 0; mask-image: linear-gradient(to left, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to left, #000 60%, transparent 99%); }
+  .listener.mirror { right: auto; left: 0; transform: scaleX(-1); mask-image: linear-gradient(to right, #000 60%, transparent 99%); -webkit-mask-image: linear-gradient(to right, #000 60%, transparent 99%); }
+  @media (max-width: 640px) { .listener { width: 46vw; opacity: .14; } }
   .back { font-family: Arial, Helvetica, sans-serif; font-size: .85em; color: var(--muted); text-decoration: none; display: inline-block; margin-top: 18px; }
   .back:hover { color: #fff; }
   header { text-align: center; padding: 28px 0 10px; }
@@ -58,13 +61,11 @@
   .v-card a { text-decoration: none; color: inherit; display: block; }
   .v-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
   .v-card .t { padding: 10px 12px; font-size: .82em; line-height: 1.4; }
-  .albums { display: flex; flex-wrap: wrap; gap: 14px; }
-  .album-card { flex: 1 1 300px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
-  .album-card a { text-decoration: none; color: inherit; display: block; }
-  .album-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
-  .album-card .t { padding: 12px 14px; }
-  .album-card .t b { display: block; font-size: 1.05em; letter-spacing: .04em; }
-  .album-card .t span { color: var(--muted); font-size: .85em; }
+  .v-card .t b { display: block; font-size: 1.05em; letter-spacing: .04em; }
+  .v-card .t span { color: var(--muted); font-size: .85em; }
+  .v-card.more a { display: flex; align-items: center; justify-content: center; min-height: 176px; text-align: center; }
+  .v-card.more .more-t b { display: block; font-size: 1.5em; letter-spacing: .04em; color: var(--ember-bright); }
+  .v-card.more .more-t span { color: var(--muted); font-size: .9em; }
   footer { text-align: center; color: var(--muted); font-size: .95em; margin-top: 40px; }
   .footer-logo { width: 84px; height: 84px; border-radius: 50%; border: 1px solid var(--line); display: block; margin: 0 auto 12px; }
   .footer-links { margin: 10px 0; }
@@ -75,6 +76,8 @@
 </style>
 </head>
 <body>
+<video class="listener" autoplay muted loop playsinline poster="../assets/listener.png" aria-hidden="true"><source src="../assets/listener.mp4" type="video/mp4"></video>
+<video class="listener mirror" autoplay muted loop playsinline poster="../assets/listener.png" aria-hidden="true"><source src="../assets/listener.mp4" type="video/mp4"></video>
 <div class="wrap">
   <a class="back" href="../">← Raw Power</a>
   <header>
@@ -109,14 +112,15 @@
       <div class="v-card"><a href="https://www.youtube.com/watch?v=PMz7RoOb8C0" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/PMz7RoOb8C0/hqdefault.jpg" alt="Two Hunters"><div class="t">Two Hunters</div></a></div>
       <div class="v-card"><a href="https://www.youtube.com/watch?v=W3xrZftW6M4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/W3xrZftW6M4/hqdefault.jpg" alt="I AM RAGNA"><div class="t">I AM RAGNA</div></a></div>
       <div class="v-card"><a href="https://www.youtube.com/watch?v=SerIWKykvUQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/SerIWKykvUQ/hqdefault.jpg" alt="STOLEN DRAKKAR"><div class="t">STOLEN DRAKKAR</div></a></div>
+      <div class="v-card more"><a href="https://www.youtube.com/@RawNordicPower/videos" target="_blank" rel="noopener"><div class="more-t"><b>Want more?</b><span>All videos on YouTube →</span></div></a></div>
     </div>
   </section>
 
   <section>
     <h2>Albums</h2>
-    <div class="albums">
-      <div class="album-card"><a href="https://www.youtube.com/watch?v=OvzHhhbpYHs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/OvzHhhbpYHs/hqdefault.jpg" alt="THE NORTH AWAKENS"><div class="t"><b>THE NORTH AWAKENS</b><span>Viking folk music album — watch on YouTube</span></div></a></div>
-      <div class="album-card"><a href="https://www.youtube.com/watch?v=AsbI8qIt9Bw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/AsbI8qIt9Bw/hqdefault.jpg" alt="Iron Rhythm of the North"><div class="t"><b>Iron Rhythm of the North</b><span>40-min workout mix — watch on YouTube</span></div></a></div>
+    <div class="carousel">
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=OvzHhhbpYHs" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/OvzHhhbpYHs/hqdefault.jpg" alt="THE NORTH AWAKENS"><div class="t"><b>THE NORTH AWAKENS</b><span>Viking folk music album — watch on YouTube</span></div></a></div>
+      <div class="v-card"><a href="https://www.youtube.com/watch?v=AsbI8qIt9Bw" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/AsbI8qIt9Bw/hqdefault.jpg" alt="Iron Rhythm of the North"><div class="t"><b>Iron Rhythm of the North</b><span>40-min workout mix — watch on YouTube</span></div></a></div>
     </div>
   </section>
 
@@ -155,8 +159,9 @@ document.getElementById('support-btn').addEventListener('click', function(){
    side cards stay tilted in 3D. Links keep working: on touch, first tap centers
    the card, second tap follows the link. */
 (function(){
-  var car = document.querySelector('.carousel');
-  if (!car) return;
+  var cars = document.querySelectorAll('.carousel');
+  if (!cars.length) return;
+  cars.forEach(function(car){
   var cards = Array.prototype.slice.call(car.querySelectorAll('.v-card'));
   var isTouch = window.matchMedia('(hover: none)').matches;
   var ticking = false;
@@ -194,7 +199,11 @@ document.getElementById('support-btn').addEventListener('click', function(){
   car.addEventListener('scroll', scheduleUpdate, { passive: true });
   window.addEventListener('resize', scheduleUpdate);
   update();
+  });
 })();
+
+/* Listener video: slow playback, same as the landing page. */
+document.querySelectorAll('video.listener').forEach(function(lv){ lv.playbackRate = 0.4; lv.play().catch(function(){}); });
 </script>
 </body>
 </html>
