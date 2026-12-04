@@ -715,7 +715,51 @@ const SONGS = [
     mp3: "https://raw.githubusercontent.com/AlenaCh514/boromir-dara-songs/main/%D0%A0%D1%83%D1%81%D0%B0%D0%BB%D0%BA%D0%B0.mp3",
     video: "https://www.youtube.com/watch?v=E3KQbnFm254",
     cover: "assets/covers/rusalka.jpg",
-    lyrics: ``
+    lyrics: `A river sleeps in velvet dark,
+Where silence leaves a ghostly mark,
+Silver ripples kiss the shore,
+And shadow rises from below.
+
+Куплет 1:
+
+They say don’t walk there at night,
+Where whispers steal the fading light,
+The air grows still, the stars go blind,
+And something pulls you from behind.
+
+Rusalka calls from the river deep,
+Her song is magic, wild and sweet.
+
+Иди ко мне... Ты не вернёшься… 
+
+Припев 1:
+
+I sing a song you cannot fight!
+Come closer now, don’t fear the night,
+I’ll take your breath, I’ll take your name,
+And wrap your soul inside my chain.
+Her whisper breaks the thoughts you keep,
+And drags your will into the deep,
+No need to run, no need to cry,
+Just close your eyes and drift inside.
+
+Rusalka steals your soul so slow,
+And never lets your spirit go...
+
+Иди ко мне... Ты не вернёшься… 
+
+Припев 2:
+
+I sing a song you cannot fight!
+Come closer now, don’t fear the night,
+I’ll take your breath, I’ll take your name,
+And wrap your soul inside my chain.
+
+There is no return, no way to track,
+Your fading mind is turning black.
+
+Ты мой… 
+Навсегда… `
   },
   {
     id: "severnyy-veter",
