@@ -71,7 +71,7 @@ Just me and the raging waves!
 Chorus:
 No map, no compass, sea and sky.
 Behind me darkness, behind me lies.
-Sea is calling, wind is wide.
+Sea is calling, wind is wild.
 I am coming, I am alive!
 I will never be your bride.
 I am the storm, I am the tide!
@@ -94,7 +94,7 @@ Now hear me! Ragna's my name!
 Final Chorus:
 No map, no compass, sea and sky.
 Behind me darkness, behind me lies.
-Sea is calling, wind is wide.
+Sea is calling, wind is wild.
 I am coming, I am alive!
 I will never be your bride.
 I am the storm, I am the tide!
@@ -172,7 +172,7 @@ Sailed away.`
   },
   {
     id: "the-island-of-the-dammed",
-    title: "The Island of the Dammed",
+    title: "The Island of the Damned",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/the-island-of-the-dammed-preview.mp3",
     cover: "assets/covers/the-island-of-the-dammed.jpg",
     video: "",
