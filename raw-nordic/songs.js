@@ -73,7 +73,7 @@ const SONGS = [
     id: "the-island-of-the-dammed",
     title: "The Island of the Dammed",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/the-island-of-the-dammed-preview.mp3",
-    cover: "",
+    cover: "assets/covers/the-island-of-the-dammed.jpg",
     video: "",
     spotify: "",
     lyrics: ``
@@ -82,7 +82,7 @@ const SONGS = [
     id: "the-valkyries-call",
     title: "The Valkyries Call!",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/the-valkyries-call-preview.mp3",
-    cover: "",
+    cover: "assets/covers/the-valkyries-call.jpg",
     video: "https://www.youtube.com/watch?v=MhtQZtACJLg",
     spotify: "",
     lyrics: `Raise your shields!
