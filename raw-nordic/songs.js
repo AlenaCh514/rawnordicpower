@@ -631,7 +631,7 @@ We'll be ashore by dawn.
 
 Chorus:
 Hoist it high! Hoist it high!
-We take the shore by the morning sky!
+We take the shore by morning light!
 Sing it loud! Land to land,
 We touch the clouds!
 Hoist it high! Hoist it high!
@@ -658,7 +658,7 @@ Farther shores, farther shores.
 
 Final Chorus:
 Hoist it high! Hoist it high!
-We take the shore by the morning sky!
+We take the shore by morning light!
 Sing it loud! Land to land,
 We touch the clouds!
 Hoist it high! Hoist it high!
