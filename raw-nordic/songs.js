@@ -626,8 +626,8 @@ Only the tide and the row, row, row.
 Pre-Chorus:
 Hear the hull complain,
 Feel the cold sea rain.
-When the dark breaks at the bow,
-We'll be ashore by dawn.
+The dark breaks at the bow,
+We're ashore right now.
 
 Chorus:
 Hoist it high! Hoist it high!
