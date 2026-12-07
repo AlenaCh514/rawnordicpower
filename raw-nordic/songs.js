@@ -133,7 +133,7 @@ Hey! Hey! Never kneel!
 
 Verse 2:
 My sail was once a wedding dress,
-Now torn by wind and salted spray.
+Now torn by wind and salt spray.
 No more to serve, no more to bless,
 I traded white for iron gray.
 
@@ -151,7 +151,7 @@ I am the tide, I am the sea.
 
 Verse 3:
 I split the sea, I broke the chain.
-No more a daughter, wife, or slave.
+No longer a daughter, wife, or slave.
 The gods now whisper out my name.
 Not she who waited — she who is brave.
 
@@ -481,7 +481,7 @@ It's always with you, deep down inside.
 
 Pre-Chorus:
 You cannot hide him, cannot run,
-He's your shadow, He's your sun.
+He's your shadow, he's your sun.
 Don't hold the fire, don't hide the flame,
 Unleash your dragon, call his name!
 
@@ -500,7 +500,6 @@ Some days he burns, some days lies still,
 Sometimes he won't bend to your will.
 He holds the fire, he guards the flame,
 And no two dragons burn the same.
-He's seen your storms, he's felt your pain,
 He's seen your storms, he's felt your pain,
 His wings will shield you from the rain.
 And when the world has closed its door,
@@ -557,7 +556,7 @@ We fear no king; we bow to none.
 
 Verse 2:
 We are the thunder, we are the flame,
-No mortal hand can bind us in a chain.
+No mortal hand can bind us in chains.
 Not made of flesh, not born to kneel,
 Our veins run hot with molten steel!
 
@@ -570,7 +569,7 @@ The sons of the North will never die!
 Chorus:
 We are wolves! We are the storm!
 Forged in fire, we are born!
-Howl! Howl! Mountain hear!
+Howl! Howl! Mountains hear!
 Howl! Howl! The wolves are here!
 
 Verse 4:
@@ -594,7 +593,7 @@ The sons of the North will never die!
 Chorus:
 We are wolves! We are the storm!
 Forged in fire, we are born!
-Howl! Howl! Mountain hear!
+Howl! Howl! Mountains hear!
 Howl! Howl! The wolves are here!
 
 Bridge:
@@ -628,7 +627,7 @@ Pre-Chorus:
 Hear the hull complain,
 Feel the cold sea rain.
 When the dark breaks at the bow,
-We'll be ashore right now.
+We'll be ashore by dawn.
 
 Chorus:
 Hoist it high! Hoist it high!
