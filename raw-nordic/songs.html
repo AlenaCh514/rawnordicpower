@@ -66,7 +66,6 @@
   .btn.disabled { opacity: .45; cursor: default; }
   .btn:hover:not(.disabled) { filter: brightness(1.15); }
   .lyrics { white-space: pre-line; font-size: 1.08em; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 24px; }
-  .lyrics .chorus { color: var(--ember-bright); font-weight: bold; }
   .note { color: var(--muted); font-size: .92em; font-style: italic; margin-top: 10px; }
   footer { text-align: center; color: var(--muted); font-size: .95em; margin-top: 40px; }
   .footer-links { margin: 10px 0; }
@@ -142,7 +141,7 @@ function renderLyricsView(id){
   view.innerHTML =
     (s.cover ? '<img class="lyrics-cover" src="'+s.cover+'" alt="'+s.title+'">' : '') +
     '<h3 style="font-size:1.2em;margin-bottom:14px;">'+s.title+'</h3>' +
-    '<div class="lyrics">'+highlightChorus(s.lyrics)+'</div>' +
+    '<div class="lyrics">'+s.lyrics+'</div>' +
     '<div class="btn-row">' + videoBtn(s) + spotifyBtn(s) + supportBtn() + '<button class="btn ghost copy-link-btn">Copy link</button></div>' +
     '<div class="support-note" id="support-note-song">A link to support the artist will appear here soon.</div>' +
     '<div class="btn-row"><a class="btn ghost" href="#">← All songs</a></div>';
@@ -150,13 +149,6 @@ function renderLyricsView(id){
 function route(){
   const id = location.hash.replace(/^#/,'');
   renderLyricsView(id || null);
-}
-function highlightChorus(text){
-  return text.split('\n').map(line => {
-    if (/^(THE VALKYRIES CALL|RISE,|A NEW|BEHOLD|HEAR THIS|FALL AND RISE|FIGHT AGAIN|DEATH IS NOT|WE RISE AGAIN)/.test(line.trim()))
-      return '<span class="chorus">'+line+'</span>';
-    return line;
-  }).join('\n');
 }
 document.addEventListener('click', e=>{
   if(e.target.classList && e.target.classList.contains('support-btn')){
