@@ -58,7 +58,52 @@ const SONGS = [
     cover: "assets/covers/i-am-ragna.jpg",
     video: "https://www.youtube.com/watch?v=W3xrZftW6M4",
     spotify: "https://open.spotify.com/track/4iupBZIZfwJZk0ody5YRpj",
-    lyrics: ``
+    lyrics: `Verse 1:
+Salt on my lips, blood on my oars.
+Stole father's ship, kicked down the door.
+No husband's chains, no father's lies.
+I left their fire for darker skies.
+
+Pre-Chorus:
+No titles here, no brides, no slaves.
+Just me and the raging waves!
+
+Chorus:
+No map, no compass, sea and sky.
+Behind me darkness, behind me lies.
+Sea is calling, wind is wide.
+I am coming, I am alive!
+I will never be your bride.
+I am the storm, I am the tide!
+
+I am Ragna!!!
+Ragna! Ragna!
+I am Ragna!!!
+Ragna! Ragna!
+
+Verse 2:
+Three nights alone, the sky turned black.
+Thor's hammer fell, no turning back.
+Waves like wolves were tearing at the hull.
+I laughed and screamed into the squall.
+
+Breakdown:
+You want me kneeling! You want me tame!
+Now hear me! Ragna's my name!
+
+Final Chorus:
+No map, no compass, sea and sky.
+Behind me darkness, behind me lies.
+Sea is calling, wind is wide.
+I am coming, I am alive!
+I will never be your bride.
+I am the storm, I am the tide!
+
+I am Ragna!!!
+Ragna! Ragna!
+
+Outro:
+I am Ragna!!!`
   },
   {
     id: "stolen-drakkar",
@@ -67,7 +112,63 @@ const SONGS = [
     cover: "assets/covers/stolen-drakkar.jpg",
     video: "https://www.youtube.com/watch?v=SerIWKykvUQ",
     spotify: "https://open.spotify.com/track/4aVpmb5RUDSdNIGYFEYBuc",
-    lyrics: ``
+    lyrics: `Verse 1:
+I stole the drakkar from the bay.
+No man to guide, no man to pray.
+The fjord was black as raven's wing.
+The north wind taught my sail to sing.
+
+Pre-Chorus:
+Hold the sail — break the chain!
+
+Chorus:
+I took the sea to set me free.
+No crown nor god can master me.
+The waves will never conquer me.
+I am the tide, I am the sea.
+
+Battle Shout:
+Hey! Hey! Blood on steel!
+Hey! Hey! Never kneel!
+
+Verse 2:
+My sail was once a wedding dress,
+Now torn by wind and salted spray.
+No more to serve, no more to bless,
+I traded white for iron gray.
+
+Pre-Chorus:
+Fire ahead!
+Let it spread!
+Dead behind!
+Left blind!
+
+Chorus:
+I took the sea to set me free.
+No crown nor god can master me.
+The waves will never conquer me.
+I am the tide, I am the sea.
+
+Verse 3:
+I split the sea, I broke the chain.
+No more a daughter, wife, or slave.
+The gods now whisper out my name.
+Not she who waited — she who is brave.
+
+Bridge:
+Ek klauf sjóinn! Ek er laus!
+I split the sea, I am free.
+Hey! Hey! Hey! Hey!
+
+Final Chorus:
+I claimed the wind, I claimed the wave.
+No hearth will hold me, nor the grave.
+The North now sings the name I gave.
+I burned the past and sailed away.
+
+Outro:
+Heia! Heia! Heia!
+Sailed away.`
   },
   {
     id: "the-island-of-the-dammed",
@@ -76,7 +177,105 @@ const SONGS = [
     cover: "assets/covers/the-island-of-the-dammed.jpg",
     video: "",
     spotify: "",
-    lyrics: ``
+    lyrics: `Intro:
+The sea has thrown me on these stones.
+No ship, no light, no way back home.
+I lift my head, I hear a sound.
+A thousand footsteps all around.
+
+The dead! The dead!
+
+Verse 1:
+I see them standing in the mist,
+With broken shields and swords in fists.
+Their eyes are cold, their faces grey,
+They stand in silence, night and day.
+No breath, no sleep, no rest, no grave,
+No peace for those the witch enslaved.
+I hear the chains beneath the ground,
+And feel a dark force all around.
+
+Pre-Chorus:
+Come closer, child, don't be afraid.
+You have survived, you should have stayed.
+The sea was kind, it tried to claim.
+But now you're mine, just like the slain.
+
+Not this time!
+
+Chorus:
+Break the chains! — Let them rise!
+Wake the warriors! — Stand and fight!
+No more slaves! — No more pain!
+Let them rise — and fight again!
+Break the chains! — Hear their call!
+Let the witch — and her spell — fall!
+From the dark — into the light!
+Valhalla calls tonight!
+
+Verse 2:
+She walks among them, pale and crowned,
+The only heartbeat on this ground.
+The dead bow down at her command,
+Their souls imprisoned by her hand.
+She stole their fate, she stole their flame,
+She bound their souls and took their names.
+They died in battle, brave and free,
+But now they serve eternally.
+
+Pre-Chorus:
+You want to run, you want to live.
+But none escape, and none forgive.
+Your flesh will fade, your bones will stay.
+And you will serve me, night and day.
+
+Not this time!
+
+Chorus:
+Break the chains! — Let them rise!
+Wake the warriors! — Stand and fight!
+No more slaves! — No more pain!
+Let them rise — and fight again!
+Break the chains! — Hear their call!
+Let the witch — and her spell — fall!
+From the dark — into the light!
+Valhalla calls tonight!
+
+Verse 3:
+I see their hands, I see their scars,
+I hear their cries beneath the stars.
+They fought for home, for blood, for kin,
+Now chained in death, they cannot win.
+I raise my voice against the night,
+I call the dead to claim their rights!
+You took their death, you stole their name,
+But you can't steal what makes them brave!
+
+Bridge:
+Take your swords! Raise your shields!
+The final battle — no one yields!
+
+You cannot break my spell!
+
+Watch me!
+
+Break! — The! — Chains!
+Break! — The! — Chains!
+
+One lifts his sword! One breaks his chain!
+One cries out loud! We live again!
+The dead are waking! The skies ignite!
+The lost are rising! Valhalla calls tonight!
+
+Final Chorus:
+Break the chains! — Let them rise!
+Wake the warriors! — Stand and fight!
+No more slaves! — No more pain!
+They will never serve again!
+Break the spell! — Let it fall!
+Raise your swords! — Hear the call!
+From the dark — into the light!
+Valhalla calls tonight!`
   },
   {
     id: "the-valkyries-call",
@@ -85,11 +284,13 @@ const SONGS = [
     cover: "assets/covers/the-valkyries-call.jpg",
     video: "https://www.youtube.com/watch?v=MhtQZtACJLg",
     spotify: "",
-    lyrics: `Raise your shields!
+    lyrics: `Intro:
+Raise your shields!
 Raise your blades!
 Hear the call!
 No one fades!
 
+Verse 1:
 From the mountains, from the skies,
 Hear the ravens, hear their cries!
 Through the thunder, through the flame,
@@ -101,20 +302,23 @@ Do you hear?
 They are calling!
 They are near!
 
+Pre-Chorus:
 The dead arise, the dead return!
 The ravens cry, the heavens burn!
 
-THE VALKYRIES CALL!
-RISE, warrior, RISE!
-A NEW BATTLE WAITS!
-BEHOLD THE SKIES!
+Chorus:
+The Valkyries call!
+Rise, warrior, rise!
+A new battle waits!
+Behold the skies!
 
-THE VALKYRIES CALL!
-RISE FROM THE GROUND!
-A NEW fight AWAITS!
-HEAR THIS SOUND!
-THE VALKYRIES CALL!
+The Valkyries call!
+Rise from the ground!
+A new fight awaits!
+Hear this sound!
+The Valkyries call!
 
+Verse 2:
 Across the sky, their shadows fly,
 With wings of fire, they ride the night.
 They choose the fallen, call their name,
@@ -126,20 +330,23 @@ Hear them cry!
 Raise your voices!
 Touch the sky!
 
+Pre-Chorus:
 The dead arise, the dead return!
 The ravens cry, the heavens burn!
 
-THE VALKYRIES CALL!
-RISE, warrior, RISE!
-A NEW BATTLE WAITS!
-BEHOLD THE SKIES!
+Chorus:
+The Valkyries call!
+Rise, warrior, rise!
+A new battle waits!
+Behold the skies!
 
-THE VALKYRIES CALL!
-RISE FROM THE GROUND!
-A NEW fight AWAITS!
-HEAR THIS SOUND!
-THE VALKYRIES CALL!
+The Valkyries call!
+Rise from the ground!
+A new fight awaits!
+Hear this sound!
+The Valkyries call!
 
+Verse 3:
 They fall at dusk, they rise at dawn,
 Their swords are ready, their fear is gone.
 They fight again, they never tire,
@@ -151,24 +358,27 @@ Fight again!
 Death is not the end!
 We rise again!
 
+Pre-Chorus:
 The dead arise, the dead return!
 The ravens cry, the heavens burn!
 
-THE VALKYRIES CALL!
-RISE, warrior, RISE!
-A NEW BATTLE WAITS!
-BEHOLD THE SKIES!
+Final Chorus:
+The Valkyries call!
+Rise, warrior, rise!
+A new battle waits!
+Behold the skies!
 
-THE VALKYRIES CALL!
-RISE FROM THE GROUND!
-A NEW fight AWAITS!
-HEAR THIS SOUND!
-THE VALKYRIES CALL!
+The Valkyries call!
+Rise from the ground!
+A new fight awaits!
+Hear this sound!
+The Valkyries call!
 
+Outro:
 Fall and rise!
 Fight again!
 
-THE VALKYRIES CALL!`
+The Valkyries call!`
   },
   {
     id: "never-give-up",
@@ -177,7 +387,76 @@ THE VALKYRIES CALL!`
     cover: "assets/covers/never-give-up.jpg",
     video: "https://www.youtube.com/watch?v=PKjgEfUN7OY",
     spotify: "https://open.spotify.com/track/3vY6BzAFabjA2LtkagLgpK",
-    lyrics: ``
+    lyrics: `Intro:
+The ship is gone, the shore is far,
+The sea has torn my world apart.
+But!!!
+Move and fight!
+
+Verse 1:
+The storm has ripped my sails to shreds,
+The waves have swallowed all my friends.
+My blood runs cold, my strength is gone,
+But I'm still fighting to hold on.
+My arms are weak, my hope is slim,
+Against the storm so dark and grim.
+The shore is just a shadow there,
+I gasp for breath in cold despair.
+
+Pre-Chorus:
+Close your eyes, the pain will fade.
+I'll hold you gently, don't be afraid.
+Let me touch your weary soul.
+I'll give you peace, I'll make you whole.
+
+But!!!
+
+Chorus:
+Move and fight! — Never bend!
+Move and fight! — Till the end!
+Through the pain! Through the pain!
+Rise again! I'll rise again!
+Move and fight!
+
+Verse 2:
+The water churns, my fingers bleed,
+The sea keeps pulling me beneath.
+A wave rolls over, steals my breath,
+I feel the grip of freezing death.
+
+Pre-Chorus:
+I'll stroke your hair, I'll close your eyes.
+And no more sorrow, no more cries.
+
+But!!!
+
+Chorus:
+Move and fight! — Never bend!
+Move and fight! — Till the end!
+Through the pain! Through the pain!
+Rise again! I'll rise again!
+Move and fight!
+
+Verse 3:
+You want my breath — but I will fight!
+You want my soul — but not tonight!
+You want me still — you want me blind!
+But I still have a shore to find!
+
+Bridge:
+You cannot see, you cannot stand.
+The waves move over, no dry land.
+I'll take you away.
+No pain, no pain.
+
+But!!!
+
+Final Chorus:
+Move and fight! — Never bend!
+Move and fight! — Till the end!
+Through the pain! Through the pain!
+Rise again! I'll rise again!
+Move and fight!`
   },
   {
     id: "wake-your-dragon",
@@ -186,7 +465,82 @@ THE VALKYRIES CALL!`
     cover: "assets/covers/wake-your-dragon.jpg",
     video: "https://www.youtube.com/watch?v=lxsPuSbHGjs",
     spotify: "https://open.spotify.com/track/1QizpOtREp0QjLus7W6358",
-    lyrics: ``
+    lyrics: `Intro:
+Break the norm!
+Be reborn!
+
+Verse 1:
+Deep in your soul, beneath the stone,
+A sleeping fire waits alone,
+Sometimes it roars, sometimes it sleeps,
+A restless beast your spirit keeps.
+It fights your chains, it breaks your pride,
+Some days you run, some days you ride.
+It can be wild, it can be kind,
+It's always with you, deep down inside.
+
+Pre-Chorus:
+You cannot hide him, cannot run,
+He's your shadow, He's your sun.
+Don't hold the fire, don't hide the flame,
+Unleash your dragon, call his name!
+
+Chorus:
+Wake your dragon! Let him fly!
+Spread his wings across the sky!
+He'll lead you where you feared to go,
+And make you stronger than you know.
+Wake your dragon! Set him free!
+Let him show what you can be!
+Let him roar! Let him rise!
+Let him set your spirit high!
+
+Verse 2:
+Some days he burns, some days lies still,
+Sometimes he won't bend to your will.
+He holds the fire, he guards the flame,
+And no two dragons burn the same.
+He's seen your storms, he's felt your pain,
+He's seen your storms, he's felt your pain,
+His wings will shield you from the rain.
+And when the world has closed its door,
+He gives you strength to rise once more.
+
+Pre-Chorus:
+You cannot chain him, cannot hide,
+He's been with you your whole damn life!
+The time has come, the time is right,
+Unleash your dragon, let him rise!
+
+Chorus:
+Wake your dragon! Let him fly!
+Spread his wings across the sky!
+He'll lead you where you feared to go,
+And make you stronger than you know.
+Wake your dragon! Set him free!
+Let him show what you can be!
+Let him roar! Let him rise!
+Let him set your spirit high!
+
+Bridge:
+He's not your enemy; he's your flame,
+Don't hide his fire, don't feel ashamed.
+Take control and ride the storm,
+Together you will be reborn!
+
+Final Chorus:
+Wake your dragon! Let him fly!
+Spread his wings across the sky!
+He'll lead you where you feared to go,
+And make you stronger than you know.
+Wake your dragon! Set him free!
+Let him show what you can be!
+Let him roar! Let him rise!
+Let him set your spirit high!
+
+Outro:
+Break the norm!
+Be reborn!`
   },
   {
     id: "we-are-wolves",
@@ -195,7 +549,63 @@ THE VALKYRIES CALL!`
     cover: "assets/covers/we-are-wolves.jpg",
     video: "https://www.youtube.com/watch?v=djUAvRsJBxg",
     spotify: "https://open.spotify.com/track/3GuWOvAWjtDq5gzb7ZXjU6",
-    lyrics: ``
+    lyrics: `Verse 1:
+Born of the storm, raised by the flame,
+The gods of the North remember our name.
+Ice in our eyes, stone instead of bones,
+We fear no king; we bow to none.
+
+Verse 2:
+We are the thunder, we are the flame,
+No mortal hand can bind us in a chain.
+Not made of flesh, not born to kneel,
+Our veins run hot with molten steel!
+
+Verse 3:
+Odin above us, guiding our way!
+Thor brings the thunder, lighting the day!
+Hear the wild call, hear the wolves cry!
+The sons of the North will never die!
+
+Chorus:
+We are wolves! We are the storm!
+Forged in fire, we are born!
+Howl! Howl! Mountain hear!
+Howl! Howl! The wolves are here!
+
+Verse 4:
+The banners rise, the ravens fly,
+We claim the earth, we shake the sky.
+No blade can break what gods have made,
+No darkness dims the fire we bear.
+
+Verse 5:
+We hunt like wolves beneath the moon,
+Our war drums shake the earth in tune.
+No chains, no fear, no master above,
+Our strength is forged in blood and love!
+
+Verse 6:
+Tremble, cowards, under iron tread,
+Hear the whispers of the waking dead.
+Hear the wild call, hear the wolves cry!
+The sons of the North will never die!
+
+Chorus:
+We are wolves! We are the storm!
+Forged in fire, we are born!
+Howl! Howl! Mountain hear!
+Howl! Howl! The wolves are here!
+
+Bridge:
+One pack! One fate! One oath! One flame!
+Born in the North! Raised by the storm!
+
+Final Chorus:
+We are wolves! We are the storm!
+Forged in fire, we are born!
+Howl! Howl! Mountains hear!
+Howl! Howl! The wolves are here!`
   },
   {
     id: "strike-the-ground",
@@ -204,7 +614,58 @@ THE VALKYRIES CALL!`
     cover: "assets/covers/strike-the-ground.jpg",
     video: "",
     spotify: "https://open.spotify.com/track/60sgERnJSp0p0TnE8vwhJH",
-    lyrics: ``
+    lyrics: `Verse 1:
+Out of the fog we come,
+Salt on the tongue, blood on the drum.
+Black water licking the oar,
+We know this road, we've sailed before.
+Lantern low and eyes like steel,
+Every man here knows the deal.
+No king above, no fear below,
+Only the tide and the row, row, row.
+
+Pre-Chorus:
+Hear the hull complain,
+Feel the cold sea rain.
+When the dark breaks at the bow,
+We'll be ashore right now.
+
+Chorus:
+Hoist it high! Hoist it high!
+We take the shore by the morning sky!
+Sing it loud! Land to land,
+We touch the clouds!
+Hoist it high! Hoist it high!
+Fog falls back when the wolves arrive!
+Strike the ground!
+One by one, we turn it round!
+
+Verse 2:
+First the cliff and the fir-tree smoke,
+Then the river and the oath we spoke.
+Stone by stone, we take our place,
+Hard like iron, face to face.
+From marsh to field to market lane,
+Every name bends under rain.
+We don't beg, we don't crawl,
+We carve our mark across them all.
+
+Bridge:
+No more drifting, no more doubt,
+Deep sea brought us, hear it shout.
+If the sea wants songs, it can keep ours,
+We'll plant our boots on farther shores!
+Farther shores, farther shores.
+
+Final Chorus:
+Hoist it high! Hoist it high!
+We take the shore by the morning sky!
+Sing it loud! Land to land,
+We touch the clouds!
+Hoist it high! Hoist it high!
+Fog falls back when the wolves arrive!
+Strike the ground!
+One by one, we turn it round!`
   },
   {
     id: "two-hunters",
@@ -213,7 +674,70 @@ THE VALKYRIES CALL!`
     cover: "assets/covers/two-hunters.jpg",
     video: "https://www.youtube.com/watch?v=PMz7RoOb8C0",
     spotify: "https://open.spotify.com/track/53s2RUHOSsDQhnGTYtiMkX",
-    lyrics: ``
+    lyrics: `Verse 1:
+Three days, no water, tongue like stone.
+Salt ate my lips, cracked to the bone.
+No water left, no bread, no hope,
+Bow on my back, I'm freezing cold.
+
+I saw black cliffs through the spray.
+Gulls screaming: grave, grave, grave.
+Father's ship thrown on jagged rocks,
+Keel on shore, the oar is broke.
+
+Pre-Chorus:
+No welcome fire, no helping hand.
+And something breathing in this land.
+
+Breakdown:
+I string my bow! With bleeding hands!
+Let any beast come — I will stand!
+This is my shore! My thirst! My kill!
+If this is death, I take it still!
+
+Chorus:
+I thought this isle was mine alone!
+Cold stone! Cold blood! Cold bone!
+Then eyes met eyes! And soul met soul!
+Two hunters, now one whole!
+
+Post-Chorus:
+Same fang! Same hunger! Same cold will!
+Two shadows on one frozen hill!
+You and I, breath to breath,
+Till the end, till our death!
+
+Verse 2:
+Foot in the heather, arrow nocked.
+Something moved behind the rock.
+Not deer, not fox, low growl, white fang.
+Wolf's eyes met mine, and silence.
+
+He leapt! I fell! Teeth grazed my throat!
+My knife found fur, his claw, my coat!
+We rolled and tore till neither stood.
+Two beasts collapsed in sand and blood.
+
+He breathed, I breathed, eye to eye.
+No prey, no hunter, just you and I.
+The same cold hunger, the same lone will.
+Two outcasts on that frozen hill.
+
+Chorus:
+I thought this isle was mine alone!
+Cold stone! Cold blood! Cold bone!
+Then eyes met eyes! And soul met soul!
+Two hunters, now one whole!
+
+Post-Chorus:
+Same fang! Same hunger! Same cold will!
+Two shadows on one frozen hill!
+You and I, breath to breath,
+Till the end, till our death!
+
+Outro:
+Not alone, you have a home!
+I am Ragna!`
   },
   {
     id: "gates-of-valhalla",
@@ -357,6 +881,68 @@ THE VALKYRIES CALL!`
     cover: "assets/covers/dont-hold-me-father.jpg",
     video: "https://www.youtube.com/watch?v=WI3HKQwHWVI",
     spotify: "https://open.spotify.com/track/6zstO0OVVoKqmzlWgeVUFw",
-    lyrics: ``
+    lyrics: `Verse 1:
+Why, father, does your hand remain
+Upon my young and restless shoulder?
+The sea calls me to sail away,
+And every wave grows dark and colder.
+
+I know, my father, you understand,
+I cannot stay here any longer.
+The longships wait, the warriors stand,
+And the call of the North grows stronger.
+
+You've grown so old, it breaks my heart,
+As if one night had stolen years.
+Though now the time has come to part,
+I see the pain behind your tears.
+
+Chorus:
+Don't be sad, my old man, don't cry!
+I wish I didn't have to say goodbye!
+Don't hold me back, oh, don't hold me back,
+Don't let your fear turn my soul black!
+Don't torment me, oh, don't tear me apart!
+I will return; I swear upon my heart!
+
+Verse 2:
+You taught me never to bend or break,
+Even when the pain runs deep.
+Never surrender, never forsake
+The vows a warrior swore to keep.
+You know you cannot hold me tight,
+You once stood where I stand today.
+You'll tell me, "If it's your duty, fight,
+But find your way back home someday."
+
+Chorus:
+Don't be sad, my old man, don't cry!
+I wish I didn't have to say goodbye!
+Don't hold me back, oh, don't hold me back,
+Don't let your fear turn my soul black!
+Don't torment me, oh, don't tear me apart!
+I will return, I swear upon my heart!
+
+Verse 3:
+You hide your tears beneath your pride,
+But I can see them in your eyes.
+May Odin guard me on this tide,
+And guide me home beneath the skies.
+If fate should claim me in the fight,
+And ravens bear me far away,
+I'll wait for you in Valhalla's light,
+Where fallen heroes feast till break of day.
+
+Final Chorus:
+Don't be sad, my old man, don't cry!
+I wish I didn't have to say goodbye!
+Don't hold me back, oh, don't hold me back,
+Don't let your fear turn my soul black!
+Don't torment me, oh, don't tear me apart!
+I will return, I swear upon my heart!
+
+Outro:
+Father, don't you cry.
+We'll meet beneath the northern sky!`
   }
 ];
