@@ -200,11 +200,36 @@ document.getElementById('support-btn').addEventListener('click', function(){
   function scheduleUpdate(){
     if (!ticking) { ticking = true; requestAnimationFrame(update); }
   }
+  /* Slow custom scroll (1s) + no hover cascade: a card only centers when the
+     pointer really moved onto it, not when it slides under a still pointer. */
+  var animId = null;
+  var pointerMoved = false;
+  var lastPX = null, lastPY = null;
+  car.addEventListener('mousemove', function(e){
+    if (lastPX === null || Math.abs(e.clientX - lastPX) > 3 || Math.abs(e.clientY - lastPY) > 3) pointerMoved = true;
+    lastPX = e.clientX; lastPY = e.clientY;
+  });
   function centerCard(card){
-    card.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    if (animId) { cancelAnimationFrame(animId); animId = null; }
+    var cx = car.getBoundingClientRect().left + car.clientWidth / 2;
+    var target = car.scrollLeft + (centerOf(card) - cx);
+    var start = car.scrollLeft, dist = target - start, t0 = null, DUR = 1000;
+    function ease(k){ return k < .5 ? 4*k*k*k : 1 - Math.pow(-2*k + 2, 3) / 2; }
+    function step(ts){
+      if (t0 === null) t0 = ts;
+      var k = Math.min((ts - t0) / DUR, 1);
+      car.scrollLeft = start + dist * ease(k);
+      if (k < 1) animId = requestAnimationFrame(step);
+      else { animId = null; scheduleUpdate(); }
+    }
+    animId = requestAnimationFrame(step);
   }
   cards.forEach(function(card){
-    card.addEventListener('mouseenter', function(){ centerCard(card); });
+    card.addEventListener('mouseenter', function(){
+      if (!pointerMoved) return;
+      pointerMoved = false;
+      centerCard(card);
+    });
     var link = card.querySelector('a');
     if (link) {
       link.addEventListener('focus', function(){ centerCard(card); });
