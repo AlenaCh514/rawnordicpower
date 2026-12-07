@@ -237,7 +237,7 @@ THE VALKYRIES CALL!`
     id: "thor-thunder",
     title: "Thor Thunder",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/thor-thunder-preview.mp3",
-    cover: "",
+    cover: "assets/covers/thor-thunder.jpg",
     video: "",
     spotify: "",
     lyrics: ``
