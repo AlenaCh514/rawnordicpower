@@ -66,6 +66,9 @@
   .btn.disabled { opacity: .45; cursor: default; }
   .btn:hover:not(.disabled) { filter: brightness(1.15); }
   .lyrics { white-space: pre-line; font-size: 1.08em; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 24px; }
+  .preview { margin-bottom: 16px; }
+  .preview-label { color: var(--muted); font-size: .92em; font-family: Arial, Helvetica, sans-serif; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; }
+  .preview audio { width: 100%; display: block; }
   .note { color: var(--muted); font-size: .92em; font-style: italic; margin-top: 10px; }
   footer { text-align: center; color: var(--muted); font-size: .95em; margin-top: 40px; }
   .footer-links { margin: 10px 0; }
@@ -141,6 +144,7 @@ function renderLyricsView(id){
   view.innerHTML =
     (s.cover ? '<img class="lyrics-cover" src="'+s.cover+'" alt="'+s.title+'">' : '') +
     '<h3 style="font-size:1.2em;margin-bottom:14px;">'+s.title+'</h3>' +
+    (s.mp3 ? '<div class="preview"><div class="preview-label">Preview — 30 seconds</div><audio controls preload="metadata" src="'+s.mp3+'"></audio></div>' : '') +
     '<div class="lyrics">'+s.lyrics+'</div>' +
     '<div class="btn-row">' + videoBtn(s) + spotifyBtn(s) + supportBtn() + '<button class="btn ghost copy-link-btn">Copy link</button></div>' +
     '<div class="support-note" id="support-note-song">A link to support the artist will appear here soon.</div>' +
