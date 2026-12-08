@@ -52,6 +52,79 @@ const LINKS = {
 
 const SONGS = [
   {
+    id: "two-memories",
+    title: "Two Memories",
+    mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/two-memories-preview.mp3",
+    cover: "assets/covers/two-memories.jpg",
+    video: "",
+    spotify: "",
+    lyrics: `Intro:
+Two lives...
+One flame...
+Two worlds...
+One name...
+
+Verse 1:
+I walk beneath the city lights,
+Among the strangers, cold and blind.
+But something ancient wakes at night,
+A thousand years inside my mind.
+I hear the waves, I feel the storm,
+The iron weight, the battle cries.
+Another life, another form,
+A warrior who never died.
+
+Pre-Chorus:
+The years are gone!
+The fires remain!
+I remember the woman
+Calling my name!
+
+Chorus:
+Two memories! Two lives!
+Two worlds are burning deep inside!
+Two memories! One name!
+I carry both through fire and flame!
+The years may pass, the worlds may fall,
+But I will find you! I hear your call!
+
+I hear your call!
+
+Verse 2:
+I remember your eyes, your name,
+The way you stood against the tide.
+We shared the fire, we shared the flame,
+And stood together side by side.
+I don't know where you are tonight,
+Or where your new life has begun.
+But I will search through every land,
+Until our two lives become one.
+
+Pre-Chorus:
+The years are gone!
+The fires remain!
+I hear the North
+Calling my name!
+
+Chorus:
+Two memories! Two lives!
+Two worlds are burning deep inside!
+Two memories! One name!
+I carry both through fire and flame!
+The years may pass, the worlds may fall,
+But I will find you! I hear your call!
+
+I hear your call!
+
+Final Chorus:
+Two memories! Two lives!
+Two worlds are burning deep inside!
+Two memories! One name!
+I carry both through fire and flame!
+The years may pass, the worlds may fall,
+But I will find you! I hear your call!`
+  },
+  {
     id: "i-am-ragna",
     title: "I Am Ragna",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/i-am-ragna-preview.mp3",
