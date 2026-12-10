@@ -539,8 +539,7 @@ Move and fight!`
     video: "https://www.youtube.com/watch?v=lxsPuSbHGjs",
     spotify: "https://open.spotify.com/track/1QizpOtREp0QjLus7W6358",
     lyrics: `Intro:
-Break the norm!
-Be reborn!
+Wake your dragon!
 
 Verse 1:
 Deep in your soul, beneath the stone,
@@ -556,17 +555,21 @@ Pre-Chorus:
 You cannot hide him, cannot run,
 He's your shadow, he's your sun.
 Don't hold the fire, don't hide the flame,
-Unleash your dragon, call his name!
+Unleash your dragon!
+Call his name!
 
 Chorus:
-Wake your dragon! Let him fly!
+Wake your dragon!
+Let him fly!
 Spread his wings across the sky!
-He'll lead you where you feared to go,
-And make you stronger than you know.
-Wake your dragon! Set him free!
+Wake your dragon!
+Set him free!
 Let him show what you can be!
 Let him roar! Let him rise!
 Let him set your spirit high!
+
+Post-Chorus:
+Wake your dragon!
 
 Verse 2:
 Some days he burns, some days lies still,
@@ -574,7 +577,7 @@ Sometimes he won't bend to your will.
 He holds the fire, he guards the flame,
 And no two dragons burn the same.
 He's seen your storms, he's felt your pain,
-His wings will shield you from the rain.
+His wings will shield you from the rain,
 And when the world has closed its door,
 He gives you strength to rise once more.
 
@@ -585,34 +588,36 @@ The time has come, the time is right,
 Unleash your dragon, let him rise!
 
 Chorus:
-Wake your dragon! Let him fly!
+Wake your dragon!
+Let him fly!
 Spread his wings across the sky!
-He'll lead you where you feared to go,
-And make you stronger than you know.
-Wake your dragon! Set him free!
+Wake your dragon!
+Set him free!
 Let him show what you can be!
 Let him roar! Let him rise!
 Let him set your spirit high!
+
+Post-Chorus:
+Wake your dragon!
 
 Bridge:
 He's not your enemy; he's your flame,
 Don't hide his fire, don't feel ashamed.
 Take control and ride the storm,
-Together you will be reborn!
+Together you'll be reborn!
 
 Final Chorus:
-Wake your dragon! Let him fly!
+Wake your dragon!
+Let him fly!
 Spread his wings across the sky!
-He'll lead you where you feared to go,
-And make you stronger than you know.
-Wake your dragon! Set him free!
+Wake your dragon!
+Set him free!
 Let him show what you can be!
 Let him roar! Let him rise!
 Let him set your spirit high!
 
 Outro:
-Break the norm!
-Be reborn!`
+Wake your dragon!`
   },
   {
     id: "we-are-wolves",
