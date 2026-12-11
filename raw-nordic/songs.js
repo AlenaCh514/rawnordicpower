@@ -52,6 +52,70 @@ const LINKS = {
 
 const SONGS = [
   {
+    id: "the-altar-of-fear",
+    title: "The Altar of Fear",
+    mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/the-altar-of-fear-preview.mp3",
+    cover: "assets/covers/the-altar-of-fear.jpg",
+    video: "",
+    spotify: "",
+    lyrics: `Verse 1:
+Through tangled woods, through endless night,
+Where ancient trees conceal the light.
+The roots reach out, they clutch our feet,
+The forest closes; we'll not retreat!
+
+But Odin's ravens know the way,
+We trust the gods; we will not stray.
+Through twisted roots, through shadowed ground,
+We march ahead, our fate unbound!
+
+Pre-Chorus:
+At last, the trees give way to stone,
+A cursed altar stands alone.
+A ghostly witch begins to rise,
+And bones awaken before our eyes!
+
+Chorus:
+You feed your fears — they grow and rise!
+You give them life — they rule your mind!
+Break their hold! Cast them away!
+The road is open — seize the day!
+Break the spell! Let darkness fall!
+We live! We rise! We break it all!
+
+We break it all!
+
+Verse 2:
+The dead arise from graves below,
+We strike them down — they rise once more!
+The witch just laughs above the ground,
+No mortal blade can bring her down!
+
+I see the sparks beneath the stone,
+The ancient altar stands alone.
+The runes ignite, their words aflame,
+And suddenly I read the name...
+
+Bridge:
+While you believe — we rise and grow!
+While you fear — you cannot go!
+
+Battle Break:
+Break the stone!
+
+Final Chorus:
+You feed your fears — they grow and rise!
+You give them life — they rule your mind!
+Break their hold! Cast them away!
+The road is open — seize the day!
+Break the spell! Let darkness fall!
+We live! We rise! We break it all!
+
+Final Chant:
+We crushed our fears.
+The road is clear.`
+  },
+  {
     id: "two-memories",
     title: "Two Memories",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/two-memories-preview.mp3",
