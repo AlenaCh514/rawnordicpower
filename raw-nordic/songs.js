@@ -1020,7 +1020,7 @@ I am Ragna!`
     title: "Don't Hold Me, Father",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/dont-hold-me-father-preview.mp3",
     cover: "assets/covers/dont-hold-me-father.jpg",
-    video: "https://www.youtube.com/watch?v=WI3HKQwHWVI",
+    video: "https://www.youtube.com/watch?v=8tGHqXJ2RhE",
     spotify: "https://open.spotify.com/track/6zstO0OVVoKqmzlWgeVUFw",
     lyrics: `Verse 1:
 Why, father, does your hand remain
