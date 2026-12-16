@@ -52,6 +52,53 @@ const LINKS = {
 
 const SONGS = [
   {
+    id: "burn-bright-our-king",
+    title: "Burn Bright, Our King",
+    mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/burn-bright-our-king-preview.mp3",
+    cover: "assets/covers/burn-bright-our-king.jpg",
+    video: "",
+    spotify: "",
+    lyrics: `[Verse 1]
+Lay him down on his own long ship
+Sword on his chest and the salt on his lip,
+Mead for the road, and a bone-handled knife,
+And the honor he carried all his life
+
+The women have wept till no tears remain,
+The children stand silent, too young to know pain
+The sea holds its breath and the wind lies down,
+And the ship goes out with its burning crown
+
+[Chorus]
+Burn bright, burn bright, ship of the dead,
+Carry our king where the brave souls tread
+Burn bright, burn bright, let the heavens know,
+A king has fallen, but his name will grow
+
+Burn bright, burn bright!
+
+[Verse 2]
+No stone shall mark the place where he lies,
+His burning ship sails under northern skies
+The flames may take his body from sight,
+But his name will burn forever bright
+
+[Chorus]
+Burn bright, burn bright, ship of the dead,
+Carry our king where the brave souls tread
+Burn bright, burn bright, let the heavens know,
+A king has fallen, but his name will grow
+
+[Final Chorus]
+Burn bright, burn bright!
+
+[Outro]
+Burn bright, burn bright
+Our king, ascend tonight!
+Rise high, rise high
+To Valhalla in the sky!`
+  },
+  {
     id: "the-altar-of-fear",
     title: "The Altar of Fear",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/the-altar-of-fear-preview.mp3",
