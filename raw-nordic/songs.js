@@ -127,7 +127,7 @@ And silence fell again.`
     title: "Burn Bright, Our King",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/burn-bright-our-king-preview.mp3",
     cover: "assets/covers/burn-bright-our-king.jpg",
-    video: "",
+    video: "https://www.youtube.com/watch?v=KYFxytB4CRc",
     spotify: "",
     lyrics: `[Verse 1]
 Lay him down on his own long ship
