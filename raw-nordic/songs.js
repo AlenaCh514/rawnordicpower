@@ -52,6 +52,77 @@ const LINKS = {
 
 const SONGS = [
   {
+    id: "the-last-gift-of-the-king",
+    title: "The Last Gift of the King",
+    mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/the-last-gift-of-the-king-preview.mp3",
+    cover: "assets/covers/the-last-gift-of-the-king.jpg",
+    video: "",
+    spotify: "",
+    lyrics: `Verse 1:
+The king stood watching from the high green hill,
+The valley below him was roaring and shrill,
+His banners were sinking like ships in the foam,
+And he knew in his heart they weren't going home.
+
+Verse 2:
+Behind him the fortress, the land of his birth,
+The children, the women, the whole of his earth,
+And among them his daughter, young Ragna, his light.
+He knew if he fell, they would die in the night.
+
+Chorus:
+Quick, my people, quick! Run, my people, run!
+The night's coming down, and the war has begun!
+Time is the last gift that I can give,
+I'll spend it all so you may live!
+Run, my people, run!
+Run, my people, run!
+Run
+
+Verse 3:
+"This is the last fight, and no one returns.
+Who goes with me?" And the silence just burns.
+No one cheered, and no one made a sound,
+They all stepped forward, and stood their ground.
+
+Verse 4:
+Ragna begged him to let her stay by his side,
+But he ordered her: lead them, be their guide.
+The boats are waiting, and the night is long,
+"Don't look back, my daughter, and be strong."
+
+Bridge:
+He touched her face, and lied with a smile:
+"Go to the river. I'll come in a while."
+
+Chorus:
+Quick, my people, quick! Run, my people, run!
+The night's coming down, and the war has begun!
+Time is the last gift that I can give,
+I'll spend it all so you may live!
+Run, my people, run!
+Run, my people, run!
+Run
+
+Verse 5:
+They fell one by one, and the king fell last,
+With his face to the war and his back to the past,
+And the boats slid out in the evening shade,
+And every life on board was the bargain he made.
+
+Final Chorus:
+Quick, my people, quick! Run, my people, run!
+The night's coming down, and the war has begun!
+Time is the last gift that I can give,
+I'll spend it all so you may live!
+Run, my people, run!
+Run, my people, run!
+
+Outro:
+One last breath, one name
+And silence fell again.`
+  },
+  {
     id: "burn-bright-our-king",
     title: "Burn Bright, Our King",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/burn-bright-our-king-preview.mp3",
