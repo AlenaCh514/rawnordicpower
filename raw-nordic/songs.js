@@ -56,7 +56,7 @@ const SONGS = [
     title: "The Last Gift of the King",
     mp3: "https://raw.githubusercontent.com/AlenaCh514/raw-nordic-power-songs/main/the-last-gift-of-the-king-preview.mp3",
     cover: "assets/covers/the-last-gift-of-the-king.jpg",
-    video: "",
+    video: "https://www.youtube.com/watch?v=EaVNuhbQ7js",
     spotify: "",
     lyrics: `Verse 1:
 The king stood watching from the high green hill,
