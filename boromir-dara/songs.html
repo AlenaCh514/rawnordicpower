@@ -64,6 +64,7 @@
   .btn.ghost { background: transparent; color: var(--ember-bright); border-color: var(--ember); }
   .btn.steel { background: transparent; color: var(--steel); border-color: var(--line); }
   .btn.spotify { background: transparent; color: #1ed760; border-color: #1ed760; }
+  .btn.ytmusic { background: transparent; color: #ff4e45; border-color: #ff4e45; }
   .btn.disabled { opacity: .45; cursor: default; }
   .btn:hover:not(.disabled) { filter: brightness(1.15); }
   .lyrics { white-space: pre-line; font-size: 1.08em; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 24px; }
@@ -100,6 +101,7 @@
     <div class="footer-links">
       <a href="https://open.spotify.com/artist/4hhMuCL2MZktPqvQswqIvU" target="_blank" rel="noopener">Spotify</a>
       <a href="https://music.amazon.com/artists/B0H445M2S3" target="_blank" rel="noopener">Amazon Music</a>
+      <a href="https://music.youtube.com/channel/UCgsS8Ylo-LiMMbb2KNYeEyw" target="_blank" rel="noopener">YouTube Music</a>
       <a href="https://www.youtube.com/@BoromirAndDara" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61594986428261" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.instagram.com/boromiranddara/" target="_blank" rel="noopener">Instagram</a>
@@ -119,6 +121,9 @@ function videoBtn(song){
 function spotifyBtn(song){
   if(!song.spotify) return '<span class="btn ghost spotify disabled">Spotify</span>';
   return '<a class="btn ghost spotify" href="'+song.spotify+'" target="_blank" rel="noopener">Spotify</a>';
+}
+function ytmusicBtn(){
+  return '<a class="btn ghost ytmusic" href="https://music.youtube.com/channel/UCgsS8Ylo-LiMMbb2KNYeEyw" target="_blank" rel="noopener">YouTube Music</a>';
 }
 function dlBtn(song){
   if(!song.mp3) return '<span class="btn disabled">Скачать бесплатно</span>';
@@ -150,7 +155,7 @@ function renderLyricsView(id){
     (s.cover ? '<img class="lyrics-cover" src="'+s.cover+'" alt="'+esc(s.title)+'">' : '') +
     '<h3 style="font-size:1.2em;margin-bottom:14px;">'+esc(s.title)+'</h3>' +
     lyricsHtml +
-    '<div class="btn-row">' + dlBtn(s) + videoBtn(s) + spotifyBtn(s) + '<button class="btn steel support-btn">Помочь артисту</button><button class="btn ghost copy-link-btn">Скопировать ссылку</button></div>' +
+    '<div class="btn-row">' + dlBtn(s) + videoBtn(s) + spotifyBtn(s) + ytmusicBtn() + '<button class="btn steel support-btn">Помочь артисту</button><button class="btn ghost copy-link-btn">Скопировать ссылку</button></div>' +
     '<div class="btn-row"><a class="btn ghost" href="#">← Все песни</a></div>';
 }
 function route(){
