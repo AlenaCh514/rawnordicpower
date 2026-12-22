@@ -63,6 +63,7 @@
   .btn.ghost { background: transparent; color: var(--ember-bright); border-color: var(--ember); }
   .btn.steel { background: transparent; color: var(--steel); border-color: var(--line); }
   .btn.spotify { background: transparent; color: #1ed760; border-color: #1ed760; }
+  .btn.ytmusic { background: transparent; color: #ff4e45; border-color: #ff4e45; }
   .btn.disabled { opacity: .45; cursor: default; }
   .btn:hover:not(.disabled) { filter: brightness(1.15); }
   .lyrics { white-space: pre-line; font-size: 1.08em; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 24px; }
@@ -102,6 +103,7 @@
       <a href="https://open.spotify.com/artist/4Q9DwFClcy4tc3WDVEiBjY" target="_blank" rel="noopener">Spotify</a>
       <a href="https://music.apple.com/us/artist/raw-nordic-power/6796071953" target="_blank" rel="noopener">Apple Music</a>
       <a href="https://music.amazon.com/artists/B0HC5DM6D9" target="_blank" rel="noopener">Amazon Music</a>
+      <a href="https://music.youtube.com/channel/UCQIbYrMY5UvQhhBEOdkKDLQ" target="_blank" rel="noopener">YouTube Music</a>
       <a href="https://www.youtube.com/@RawNordicPower" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61596821917273" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.instagram.com/rawnordicpower/" target="_blank" rel="noopener">Instagram</a>
@@ -122,6 +124,9 @@ function videoBtn(song){
 function spotifyBtn(song){
   if(!song.spotify) return '<span class="btn ghost spotify disabled">Spotify</span>';
   return '<a class="btn ghost spotify" href="'+song.spotify+'" target="_blank" rel="noopener">Spotify</a>';
+}
+function ytmusicBtn(){
+  return '<a class="btn ghost ytmusic" href="https://music.youtube.com/channel/UCQIbYrMY5UvQhhBEOdkKDLQ" target="_blank" rel="noopener">YouTube Music</a>';
 }
 
 let searchQuery = '';
@@ -146,7 +151,7 @@ function renderLyricsView(id){
     '<h3 style="font-size:1.2em;margin-bottom:14px;">'+s.title+'</h3>' +
     (s.mp3 ? '<div class="preview"><div class="preview-label">Preview — 30 seconds</div><audio controls preload="metadata" src="'+s.mp3+'"></audio></div>' : '') +
     '<div class="lyrics">'+s.lyrics+'</div>' +
-    '<div class="btn-row">' + videoBtn(s) + spotifyBtn(s) + supportBtn() + '<button class="btn ghost copy-link-btn">Copy link</button></div>' +
+    '<div class="btn-row">' + videoBtn(s) + spotifyBtn(s) + ytmusicBtn() + supportBtn() + '<button class="btn ghost copy-link-btn">Copy link</button></div>' +
     '<div class="support-note" id="support-note-song">A link to support the artist will appear here soon.</div>' +
     '<div class="btn-row"><a class="btn ghost" href="#">← All songs</a></div>';
 }
